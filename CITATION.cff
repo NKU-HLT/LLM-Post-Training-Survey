@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Please cite the paper and identify the version of the research software used.
+  See PROVENANCE.md for data sources and rights.
+title: LLM Post-Training Survey — Paired behavioral diagnostics on Reasoning Gym
+type: software
+version: 1.0.0
+authors:
+- given-names: Shiwan
+  family-names: Zhao
+- given-names: Zhihu
+  family-names: Wang
+- given-names: Xuyang
+  family-names: Zhao
+- given-names: Jiaming
+  family-names: Zhou
+- given-names: Caiyue
+  family-names: Xu
+- given-names: Chenfei
+  family-names: Liu
+- given-names: Liting
+  family-names: Zhang
+- given-names: Yuhang
+  family-names: Jia
+- given-names: Yanzhe
+  family-names: Zhang
+- given-names: Hualong
+  family-names: Yu
+- given-names: Zichen
+  family-names: Xu
+- given-names: Qicheng
+  family-names: Li
+- given-names: Yong
+  family-names: Qin
+license: Apache-2.0
+keywords:
+- language models
+- post-training
+- behavioral evaluation
+- reproducibility

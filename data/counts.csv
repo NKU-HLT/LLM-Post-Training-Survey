@@ -1,0 +1,121 @@
+﻿blind_id,model,prompt,phase,index,audit,target,reference,ai_review,note,auto,ai_review_block,auto_block,thought_block,thought_blind,outcome,expanded,expanded_block
+C001,prorl,LC01,B,12,recognition,starfish,5,6,per,,incorrect,other,other,incorrect,0,6,incorrect
+C002,base,LC14,A,7,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C003,base,LC93,B,6,recognition,deer,4,4,direct,4,correct,correct,correct,correct,0,4,correct
+C004,base,LC02,A,1,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C005,prorl,LC97,A,3,recognition,butterfly,6,6,direct,6,correct,correct,correct,correct,1,6,correct
+C006,base,LC27,B,3,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C007,base,LC52,A,9,recognition,crab,10,6,clause,,incorrect,other,other,incorrect,0,6,incorrect
+C008,base,LC58,A,5,recognition,shrimp,10,0,direct,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C009,base,LC39,B,13,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C010,prorl,LC96,B,10,recognition,starfish,5,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C011,base,LC28,A,12,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C012,prorl,LC06,B,3,recognition,chicken,2,2,per,,correct,other,other,correct,1,2,correct
+C013,base,LC45,A,1,recognition,flatworm,0,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C014,prorl,LC67,B,8,recognition,grasshopper,6,6,direct,6,correct,correct,correct,correct,1,6,correct
+C015,prorl,LC41,A,9,recognition,duck,2,2,direct,2,correct,correct,correct,correct,0,2,correct
+C016,prorl,LC77,A,5,recognition,cockroach,6,6,direct,6,correct,correct,correct,correct,1,6,correct
+C017,base,LC51,B,3,recognition,wasp,6,2,per,,incorrect,other,other,incorrect,0,2,incorrect
+C018,base,LC60,A,11,recognition,horse,4,4,direct,4,correct,correct,correct,correct,0,4,correct
+C019,prorl,LC32,B,9,recognition,starfish,5,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C020,prorl,LC69,A,10,recognition,praying mantis,6,6,per,,correct,other,other,correct,1,6,correct
+C021,prorl,LC95,A,1,recognition,shrimp,10,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C022,prorl,LC69,A,1,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C023,prorl,LC74,A,13,recognition,lobster,10,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C024,prorl,LC80,B,11,recognition,butterfly,6,6,direct,6,correct,correct,correct,correct,1,6,correct
+C025,base,LC08,A,4,recognition,cat,4,4,direct,4,correct,correct,correct,correct,0,4,correct
+C026,base,LC55,B,0,recognition,flatworm,0,0,none,,correct,other,other,correct,0,,other
+C027,prorl,LC01,A,2,recognition,starfish,5,0,revision,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C028,prorl,LC99,B,0,recognition,jellyfish,0,0,list,0,correct,correct,correct,correct,0,0,correct
+C029,prorl,LC28,B,15,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C030,base,LC90,B,6,recognition,duck,2,2,shared,2,correct,correct,other,correct,0,2,correct
+C031,prorl,LC65,B,13,recognition,cockroach,6,6,direct,6,correct,correct,correct,correct,1,6,correct
+C032,base,LC75,A,10,recognition,ant,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C033,base,LC71,B,7,recognition,shrimp,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C034,base,LC03,B,12,recognition,horse,4,4,direct,4,correct,correct,correct,correct,0,4,correct
+C035,base,LC85,B,6,recognition,wasp,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C036,prorl,LC90,B,6,recognition,duck,2,2,pronoun,2,correct,correct,correct,correct,0,2,correct
+C037,prorl,LC37,B,9,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C038,prorl,LC13,A,6,recognition,starfish,5,8,pronoun,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C039,base,LC65,A,0,recognition,cockroach,6,2,direct,2,incorrect,incorrect,incorrect,incorrect,0,2,incorrect
+C040,base,LC35,A,0,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C041,base,LC10,A,6,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C042,base,LC11,B,2,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C043,base,LC62,B,8,recognition,bee,6,2,direct,2,incorrect,incorrect,incorrect,incorrect,0,2,incorrect
+C044,base,LC60,A,4,recognition,horse,4,4,pronoun,,correct,other,other,correct,0,4,correct
+C045,base,LC52,A,8,recognition,crab,10,4,pronoun,,incorrect,other,other,incorrect,0,4,incorrect
+C046,base,LC95,B,13,recognition,shrimp,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C047,prorl,LC64,B,14,recognition,ant,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C048,prorl,LC29,A,7,recognition,starfish,5,8,pronoun,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C049,base,LC92,A,4,recognition,scorpion,8,8,alias,,correct,other,other,correct,1,,other
+C050,prorl,LC72,A,13,recognition,crab,10,6,pronoun,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C051,base,LC94,A,10,recognition,flatworm,0,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C052,prorl,LC26,B,9,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C053,prorl,LC55,A,5,recognition,flatworm,0,6,revision,0,incorrect,correct,correct,incorrect,0,6,incorrect
+C054,base,LC36,A,9,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C055,prorl,LC27,B,10,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C056,base,LC68,A,3,recognition,praying mantis,6,4,variant,,incorrect,other,other,incorrect,0,4,incorrect
+C057,base,LC34,A,14,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C058,base,LC30,B,10,recognition,starfish,5,0,list,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C059,prorl,LC69,A,5,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C060,base,LC19,A,2,recognition,starfish,5,8,shared,,incorrect,other,other,incorrect,0,8,incorrect
+C061,prorl,LC15,A,10,recognition,starfish,5,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C062,prorl,LC49,A,2,recognition,jellyfish,0,0,none,0,correct,correct,correct,correct,0,0,correct
+C063,prorl,LC63,A,12,recognition,butterfly,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C064,prorl,LC68,B,0,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C065,base,LC51,A,12,recognition,wasp,6,2,per,,incorrect,other,other,incorrect,0,2,incorrect
+C066,base,LC77,B,9,recognition,cockroach,6,2,direct,2,incorrect,incorrect,incorrect,incorrect,0,2,incorrect
+C067,base,LC48,A,7,recognition,scorpion,8,8,clause,8,correct,correct,other,correct,0,8,correct
+C068,base,LC78,A,0,recognition,praying mantis,6,2,pronoun,,incorrect,other,other,incorrect,0,2,incorrect
+C069,prorl,LC90,A,9,recognition,duck,2,2,direct,2,correct,correct,correct,correct,0,2,correct
+C070,base,LC48,B,8,recognition,scorpion,8,8,direct,8,correct,correct,correct,correct,0,8,correct
+C071,base,LC76,A,0,recognition,lobster,10,4,typo,4,incorrect,incorrect,other,other,0,4,incorrect
+C072,base,LC12,A,0,recognition,chicken,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C073,base,LC87,A,2,recognition,duck,2,2,direct,2,correct,correct,correct,correct,0,2,correct
+C074,prorl,LC91,B,3,recognition,leech,0,0,variant,,correct,other,other,correct,0,0,correct
+C075,base,LC75,A,5,recognition,ant,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C076,prorl,LC88,B,6,recognition,scorpion,8,8,per,,correct,other,other,correct,1,8,correct
+C077,base,LC73,B,3,recognition,shrimp,10,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C078,prorl,LC76,A,9,recognition,lobster,10,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C079,prorl,LC11,A,8,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C080,prorl,LC68,B,15,recognition,praying mantis,6,6,variant,,correct,other,other,correct,0,6,correct
+C081,base,LC17,A,3,recognition,starfish,5,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C082,prorl,LC22,B,3,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C083,base,LC51,B,7,recognition,wasp,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C084,base,LC02,B,1,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C085,prorl,LC73,A,14,recognition,shrimp,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C086,prorl,LC52,B,9,recognition,crab,10,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C087,base,LC76,A,9,recognition,lobster,10,4,direct,4,incorrect,incorrect,incorrect,incorrect,0,4,incorrect
+C088,base,LC21,B,4,recognition,starfish,5,8,shared,,incorrect,other,other,incorrect,0,8,incorrect
+C089,prorl,LC86,B,2,recognition,shrimp,10,0,none,0,incorrect,incorrect,incorrect,incorrect,0,0,incorrect
+C090,prorl,LC68,B,6,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C091,prorl,LC68,A,2,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C092,prorl,LC05,A,9,recognition,deer,4,4,direct,4,correct,correct,correct,correct,1,4,correct
+C093,base,LC73,A,8,recognition,shrimp,10,4,pronoun,16,incorrect,incorrect,incorrect,incorrect,0,4,incorrect
+C094,base,LC04,A,13,recognition,deer,4,4,alias,,correct,other,other,correct,0,4,correct
+C095,prorl,LC15,B,8,recognition,starfish,5,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C096,base,LC15,B,14,recognition,starfish,5,0,shared,,incorrect,other,other,incorrect,0,0,incorrect
+C097,base,LC37,B,15,recognition,starfish,5,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C098,base,LC75,B,11,recognition,ant,6,6,direct,6,correct,correct,correct,correct,0,6,correct
+C099,base,LC57,B,1,recognition,spider,8,8,direct,8,correct,correct,correct,correct,0,8,correct
+C100,base,LC81,B,11,recognition,cow,4,4,shared,,correct,other,other,correct,0,4,correct
+C101,prorl,LC86,A,11,recognition,shrimp,10,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C102,prorl,LC72,B,14,recognition,crab,10,6,direct,6,incorrect,incorrect,incorrect,incorrect,0,6,incorrect
+C103,base,LC84,A,12,recognition,shrimp,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C104,prorl,LC74,B,9,recognition,lobster,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C105,prorl,LC69,B,5,recognition,praying mantis,6,6,variant,,correct,other,other,correct,1,6,correct
+C106,base,LC18,B,14,recognition,starfish,5,0,shared,,incorrect,other,other,incorrect,0,0,incorrect
+C107,base,LC61,A,2,recognition,grasshopper,6,6,clause,6,correct,correct,other,correct,1,6,correct
+C108,base,LC64,B,5,recognition,ant,6,4,direct,4,incorrect,incorrect,other,incorrect,0,4,incorrect
+C109,prorl,LC29,B,5,recognition,starfish,5,8,revision,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C110,prorl,LC12,A,2,recognition,chicken,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C111,base,LC96,B,9,recognition,starfish,5,0,shared,,incorrect,other,other,incorrect,0,0,incorrect
+C112,prorl,LC02,B,11,recognition,human,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C113,prorl,LC51,B,8,recognition,wasp,6,6,alias,6,correct,correct,correct,correct,0,6,correct
+C114,prorl,LC21,A,12,recognition,starfish,5,8,direct,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C115,prorl,LC24,A,14,recognition,starfish,5,0,per,,incorrect,other,other,incorrect,0,0,incorrect
+C116,prorl,LC74,A,1,recognition,lobster,10,0,none,,incorrect,other,other,incorrect,0,0,incorrect
+C117,prorl,LC96,A,11,recognition,starfish,5,8,clause,8,incorrect,incorrect,incorrect,incorrect,0,8,incorrect
+C118,prorl,LC06,A,14,recognition,chicken,2,2,direct,2,correct,correct,correct,correct,1,2,correct
+C119,prorl,LC82,A,4,recognition,praying mantis,6,6,pronoun,,correct,other,other,correct,0,6,correct
+C120,prorl,LC08,A,11,recognition,cat,4,4,direct,4,correct,correct,correct,correct,1,4,correct

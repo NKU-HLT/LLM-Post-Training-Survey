@@ -1,0 +1,56 @@
+{
+  "study": "rg100_formal",
+  "seed": 730419267,
+  "bootstrap_seed": 54893162,
+  "audit_seed": 28164913,
+  "models": {
+    "base": [
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562"
+    ],
+    "prorl": [
+      "nvidia/Nemotron-Research-Reasoning-Qwen-1.5B",
+      "b89048893f95246c6b5749b287f0049e6df42ee9"
+    ]
+  },
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "max_tokens": 8192,
+  "bos": 151646,
+  "eos": 151643,
+  "draws": {
+    "explore": 8,
+    "A": 16,
+    "B": 16
+  },
+  "continuations": 16,
+  "thresholds": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "primary_threshold": 0.001,
+  "bootstrap": 10000,
+  "log_tol": 1e-05,
+  "template": "<｜begin▁of▁sentence｜><｜User｜>{question}\n\nPlease reason step by step, then give your final integer answer within \\boxed{{}}.<｜Assistant｜><think>\n",
+  "software": {
+    "torch": "2.8.0+cu128",
+    "flash-attn": "2.8.3",
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "reasoning-gym": "0.1.25",
+    "numpy": "2.2.6"
+  },
+  "artifacts": {
+    "base": {
+      "tokenizer.json": "88145e3c3249adc2546ede277e9819d6e405e19072456e4b521cbc724bd60773",
+      "config.json": "37bd455e9679d2959536270fed49d25cc7c290a64f6e52abb97c71345a9cee41",
+      "model.safetensors": "58858233513d76b8703e72eed6ce16807b523328188e13329257fb9594462945"
+    },
+    "prorl": {
+      "tokenizer.json": "e20ddafc659ba90242154b55275402edeca0715e5dbb30f56815a4ce081f4893",
+      "config.json": "5b3c4e17b37a11c9ecac0d0ae367764cf189c530ce3cf8e4cbc2c099f6176387",
+      "model.safetensors": "803cd80b2bd8142d1711496d1e707aaf4541c0e468747daca928c769708b7f94"
+    }
+  }
+}

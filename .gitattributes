@@ -1,0 +1,4 @@
+# Keep byte-for-byte checksums valid across Git configurations.
+* -text
+*.gz binary
+*.png binary

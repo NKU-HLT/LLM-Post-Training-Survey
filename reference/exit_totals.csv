@@ -1,0 +1,4 @@
+threshold,all_exits,observed_exits,candidate_only,prompts_with_exits,comparable_prompts,shared_benchmark,only_shared_nonbenchmark,none_shared
+0.0001,82,78,4,70,70,41,9,20
+0.001,70,67,3,63,63,35,9,19
+0.01,43,41,2,38,37,23,5,9

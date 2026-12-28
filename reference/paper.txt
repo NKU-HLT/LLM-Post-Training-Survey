@@ -1,0 +1,173 @@
+# Reference values for the independent calculation. Values in manuscript units.
+# Each key is a field in results.json. "_" skips an additional unreported digit or endpoint.
+# "null" is undefined. Intervals follow the point estimate in lower, upper order.
+[4]
+pass@1 8.34 23.28 14.94 9.88 20.25
+pass@8 19.31 24.25 4.94 0.23 9.83
+pass@16 24.40 24.50 0.10 -5.13 5.14
+[5]
+root 509 157 269 83 0 0.406
+counting 287 0 70 0 217 null
+[C1]
+base 800 1600 1600 2592 6592
+prorl 800 1600 1600 1728 5728
+[appendix_C2]
+fixed_pass1_ci 14.24 15.63
+[C2]
+base 115 112 470 48 54 0 1
+prorl 26 169 509 59 36 0 1
+[C3]
+base 102 5395 1.22e-7 4.23e-7
+prorl 95 31594 2.15e-7 2.94e-6
+[C4]
+base.tokens 1784063 456 496 533 1036.2
+prorl.tokens 9275650 2271 2666.5 3183.25 4968.5
+base.checks 3198 2 0 267 267 267 35
+prorl.checks 3195 3 2 745 745 745 227
+base.A_B 70 7 4 19
+prorl.A_B 75 0 1 24
+A.models 70 6 4 20
+B.models 70 5 7 18
+base.covered_rare_frequent 30 16 _
+prorl.covered_rare_frequent 25 _ 24
+base.switches 11
+prorl.switches 1
+jointly_covered 22
+token_ratio 5.20
+posthoc.change_16_minus_1 -14.83 -19.73 -10.14
+starfish 31 992 4 1 -0.30 -1.01 0.20
+other 69 2208 263 744 21.78 14.45 29.50
+[C5]
+consistent.base 1310 236 40.94 7.375 18.02
+consistent.prorl 1784 701 55.75 21.906 39.29
+inconsistent.base 1499 8 46.84 0.250 0.53
+inconsistent.prorl 1315 6 41.09 0.188 0.46
+unidentified.base 391 23 12.22 0.719 5.88
+unidentified.prorl 101 38 3.16 1.188 37.62
+consistent.n 54
+consistent.full 14.53 9.72 19.72
+consistent.joint 24.54 16.34 33.15
+consistent.reach 7.70 3.16 12.98
+consistent.success 16.84 10.08 24.21
+consistent.net_counts 465 424 5 41
+inconsistent.n 51
+inconsistent.full -0.06 -0.38 0.25
+inconsistent.joint 0.18 -0.21 0.66
+inconsistent.reach -0.39 -1.29 0.11
+inconsistent.success 0.57 -0.19 1.65
+inconsistent.net_counts -2 _ _ _
+unidentified.n 30
+unidentified.full 0.47 -0.53 1.75
+unidentified.joint 2.92 0.00 6.90
+unidentified.reach 0.25 -1.06 1.70
+unidentified.success 2.67 0.05 6.00
+unidentified.net_counts 15 _ _ _
+block_tv 0.214 0.171 0.259
+pass_difference 478
+[C6]
+prefixes 197 90 102 0 95
+root.0.0001 157 269 83 0 _ _ _ _ 50 _
+root.0.001 157 269 83 0 73 100 56 0 34 475
+root.0.01 157 269 83 0 _ _ _ _ 2 _
+counting.0.0001 0 82 0 205 0 70 0 90 _ _
+counting.0.001 0 70 0 217 0 63 0 90 0 287
+counting.0.01 0 43 0 244 0 38 0 90 _ _
+root.M_entry 0.6837 0.6036 0.7614
+root.M_exit 0.9468 0.9330 0.9594
+root.M_shared 0.2647 0.1974 0.3345
+root.shared_mass 0.0532 0.3163
+root.D_shared 0.4061 0.3807 0.4240
+within 27 0.419
+effective 352 240
+minimum 0.02296 0.02913
+base.top_token First 70.01
+prorl.top_token Alright 80.78
+counting.M_entry 0 _ _
+counting.M_exit 0.02784 0.01910 0.03753
+counting.M_shared 0 _ _
+counting.D_shared null null null
+counting.undefined 10000
+max_prorl 2.57e-6
+base.reasons 93 38 50 36 70
+prorl.reasons 148 8 36 95 0
+base.hits 77
+prorl.hits 0
+[C7]
+base.arms 54 864 20 10 195 50
+prorl.arms 36 576 15 15 73 36
+base.wins_ties_losses 21 30 3
+prorl.wins_ties_losses 6 30 0
+base.reach 0.00444 0.01305 25
+prorl.reach 6.33e-27 1.21e-10 195
+base.primary.local 21.41 11.95 31.73
+prorl.primary.local 10.07 2.57 19.09
+base.primary.arrival 0.251 0.071 0.499
+prorl.primary.arrival 1.05e-8 1.65e-20 3.43e-8
+base.supplement.replace 0.219 0.043 0.465
+prorl.supplement.replace 1.05e-8 1.65e-20 3.43e-8
+base.posthoc.free 20.25 10.99 30.41
+prorl.posthoc.free 10.07 2.57 19.09
+base.fixed.local 19.86 22.96
+prorl.fixed.local 8.73 11.41
+base.fixed.arrival 0.228 0.275
+prorl.fixed.arrival 8.47e-9 1.25e-8
+base.boundary 33
+prorl.boundary 30
+base.two_largest_percent ~61
+prorl.LC31 104 4.31e-9 1 0 0 14 99.998
+prorl.LC31.exact_ci 61.65 98.45 0 20.59
+prorl.posthoc.exclude31 35 7.86 _ _ 2.04e-13 _ _
+base.zero_A 74 1184 4 42 18.60 8.49 30.14
+prorl.zero_A 76 1216 1 35 10.18 2.50 19.32
+[7_4]
+base.posthoc.funnel 54 42 40 13 27 0
+prorl.posthoc.funnel 36 35 35 5 30 0
+base.posthoc.low_reach 21 6
+prorl.posthoc.low_reach 36 6
+prorl.bound_pp 1.21e-8
+[C8]
+frozen 236 701 14.53 9.72 19.72 54 7.70 16.84
+screened 236 701 14.53 _ _ 54 7.70 16.84
+reasoning 219 700 15.03 _ _ 52 8.96 15.62
+expanded 250 736 15.19 10.13 20.53 56 9.45 16.50
+expanded.unidentified 72 1
+base.matched 44 25.71 14.33 37.93
+prorl.matched 20 18.13 5.15 33.04
+base.earlier 10 _
+prorl.earlier 16 _
+base.final 11 _ 0 16 9.09
+base.reasoning 43 _ 10 179 24.56
+prorl.final 0 _ _ _ null
+prorl.reasoning 36 _ _ _ _
+audit 123 120 86 157
+answers 88 35 123 24 119 1 3
+counts 80 79 78 118
+flagged 14 4
+site_audit 91 90 1
+base.missing 20 5
+prorl.missing 20 12
+base.recognition 864 818 _ _
+prorl.recognition 576 73 289 23
+base.late 254
+prorl.late 11
+expanded.net 486
+[C9]
+case LC01 base 27 8 5 1 0 7.56e-5 7.56e-7 0 0 0 0 0
+exact_ci 0 20.59
+[C1]
+all_draws 12320
+[C5]
+posthoc.overlap 18 4
+[C7]
+base.ineligible 46
+prorl.ineligible 64
+[C8]
+earlier_total 26 25
+LC99 4 446 7 0 0 0 0
+conflicts_last_box_pass 0
+[C1]
+base.generated 2592 0 6592
+prorl.generated 1776 48 5776
+all_generated 12368
+[C8]
+position_review 199 2 197

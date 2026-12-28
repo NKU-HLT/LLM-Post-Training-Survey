@@ -1,0 +1,76 @@
+Paired diagnostics on Reasoning Gym
+Supplementary materials for the following study
+Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence
+Copyright 2026 Shiwan Zhao et al., to the extent of their rights.
+
+Scope of the two grants
+
+The authors license their original software, tests, plotting and verification
+scripts, and executable configuration under the Apache License, Version 2.0
+(SPDX Apache-2.0). See LICENSE. Keep this notice and the license with
+redistributed copies and identify modifications as required by that license.
+
+The authors license the rights they hold in the study design, measurements,
+annotations, tables, figure, documentation, and selection and arrangement
+of records under Creative Commons Attribution 4.0 International
+(SPDX CC-BY-4.0). See LICENSE-DATA.txt and
+https://creativecommons.org/licenses/by/4.0/
+
+For attribution, identify the authors and study above, link to the source
+when available and to the license, retain applicable notices and indicate
+changes. These grants apply to the authors' contributions in both the
+repository and the full archive. They create no exclusive rights in facts
+or other unprotected material and grant no rights held by third parties.
+
+Reasoning Gym questions and adaptations
+
+The 100 questions and reference answers were generated with the
+leg_counting task in Reasoning Gym 0.1.25 by the Open-Thought community
+(Stojanovski et al., 2025). The package is licensed under Apache 2.0.
+The accompanying LICENSE reproduces the package's Apache license.
+Retain applicable upstream notices with any covered material.
+
+Changes by the study authors
+- We selected, ordered and annotated the 100 items and added an inference
+  instruction to the original questions.
+- For the 400 unit-count prompts, we reused each item's animal list and
+  quantities, asked about one animal at a time and supplied the preceding
+  unit counts where applicable. We added a response format instruction.
+
+https://pypi.org/project/reasoning-gym/0.1.25/
+https://github.com/open-thought/reasoning-gym
+PyPI wheel SHA-256 7f17a3eddb13c015d7d4a755ed576a061df889faf9468bcc2cca334ebe9e0435
+
+Models used for local inference
+
+Base, DeepSeek-AI, DeepSeek-R1-Distill-Qwen-1.5B
+DeepSeek identifies the model weights and code as MIT-licensed.
+https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562/README.md
+https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562/LICENSE
+
+ProRL v1, NVIDIA, Nemotron-Research-Reasoning-Qwen-1.5B
+NVIDIA specifies CC BY-NC 4.0 and research and development use only.
+Observe these conditions when obtaining and using the checkpoint.
+https://huggingface.co/nvidia/Nemotron-Research-Reasoning-Qwen-1.5B/blob/b89048893f95246c6b5749b287f0049e6df42ee9/README.md
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Model outputs, token sequences and reuse
+
+The authors provide generated responses as experimental evidence for
+scientific inspection and reproduction. The repository includes masked
+excerpts and token traces. The full archive includes unmasked responses
+from both checkpoints. Token sequences may reconstruct the original text.
+Apply the same rights review to those sequences as to decoded responses.
+
+The checkpoint terms above identify the terms for the models. They do
+not by themselves establish the rights in each output. The authors claim
+no exclusive ownership of third-party material. The authors' CC BY 4.0
+grant for their contributions does not relicense upstream material or
+guarantee permission to reuse every response. Check the rights applicable
+to the content you plan to reuse or redistribute, particularly before
+commercial use. Obtain any additional permissions required for that use.
+
+The release excludes model weights, tokenizers, model source trees,
+the benchmark library and third-party dependencies. Obtain them from
+their providers under the applicable terms. No endorsement by the
+providers is implied.

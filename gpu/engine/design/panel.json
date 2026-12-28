@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "LC01",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 starfishs, 4 ants, 3 leechs, 6 jellyfishs?\n",
+    "reference_answer": "49",
+    "generator_seed": 20261212,
+    "generator_index": 2,
+    "animals": [
+      [
+        "starfish",
+        5
+      ],
+      [
+        "ant",
+        4
+      ],
+      [
+        "leech",
+        3
+      ],
+      [
+        "jellyfish",
+        6
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC02",
+    "stratum": "other_2",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 humans, 4 spiders, 5 deers, 3 scorpions?\n",
+    "reference_answer": "90",
+    "generator_seed": 20261212,
+    "generator_index": 3,
+    "animals": [
+      [
+        "human",
+        7
+      ],
+      [
+        "spider",
+        4
+      ],
+      [
+        "deer",
+        5
+      ],
+      [
+        "scorpion",
+        3
+      ]
+    ],
+    "target": "human",
+    "count": 2
+  },
+  {
+    "id": "LC03",
+    "stratum": "other_4",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 horses, 4 chickens, 8 crabs, 3 lions?\n",
+    "reference_answer": "136",
+    "generator_seed": 20261212,
+    "generator_index": 10,
+    "animals": [
+      [
+        "horse",
+        9
+      ],
+      [
+        "chicken",
+        4
+      ],
+      [
+        "crab",
+        8
+      ],
+      [
+        "lion",
+        3
+      ]
+    ],
+    "target": "horse",
+    "count": 4
+  },
+  {
+    "id": "LC04",
+    "stratum": "other_4",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 deers, 6 snakes, 5 cockroachs, 4 tigers?\n",
+    "reference_answer": "54",
+    "generator_seed": 20261212,
+    "generator_index": 19,
+    "animals": [
+      [
+        "deer",
+        2
+      ],
+      [
+        "snake",
+        6
+      ],
+      [
+        "cockroach",
+        5
+      ],
+      [
+        "tiger",
+        4
+      ]
+    ],
+    "target": "deer",
+    "count": 4
+  },
+  {
+    "id": "LC05",
+    "stratum": "other_4",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 deers, 7 grasshoppers, 6 praying mantiss, 3 chickens?\n",
+    "reference_answer": "92",
+    "generator_seed": 20261212,
+    "generator_index": 23,
+    "animals": [
+      [
+        "deer",
+        2
+      ],
+      [
+        "grasshopper",
+        7
+      ],
+      [
+        "praying mantis",
+        6
+      ],
+      [
+        "chicken",
+        3
+      ]
+    ],
+    "target": "deer",
+    "count": 4
+  },
+  {
+    "id": "LC06",
+    "stratum": "other_2",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 chickens, 6 cockroachs, 2 dogs, 3 cows?\n",
+    "reference_answer": "64",
+    "generator_seed": 20261212,
+    "generator_index": 24,
+    "animals": [
+      [
+        "chicken",
+        4
+      ],
+      [
+        "cockroach",
+        6
+      ],
+      [
+        "dog",
+        2
+      ],
+      [
+        "cow",
+        3
+      ]
+    ],
+    "target": "chicken",
+    "count": 2
+  },
+  {
+    "id": "LC07",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 8 praying mantiss, 6 bees, 9 spiders?\n",
+    "reference_answer": "166",
+    "generator_seed": 20261212,
+    "generator_index": 27,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "praying mantis",
+        8
+      ],
+      [
+        "bee",
+        6
+      ],
+      [
+        "spider",
+        9
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC08",
+    "stratum": "other_4",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 cats, 9 ants, 8 spiders, 5 sheeps?\n",
+    "reference_answer": "166",
+    "generator_seed": 20261212,
+    "generator_index": 32,
+    "animals": [
+      [
+        "cat",
+        7
+      ],
+      [
+        "ant",
+        9
+      ],
+      [
+        "spider",
+        8
+      ],
+      [
+        "sheep",
+        5
+      ]
+    ],
+    "target": "cat",
+    "count": 4
+  },
+  {
+    "id": "LC09",
+    "stratum": "other_4",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 deers, 5 crabs, 3 bees, 8 butterflys?\n",
+    "reference_answer": "148",
+    "generator_seed": 20261212,
+    "generator_index": 37,
+    "animals": [
+      [
+        "deer",
+        8
+      ],
+      [
+        "crab",
+        5
+      ],
+      [
+        "bee",
+        3
+      ],
+      [
+        "butterfly",
+        8
+      ]
+    ],
+    "target": "deer",
+    "count": 4
+  },
+  {
+    "id": "LC10",
+    "stratum": "other_2",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 humans, 3 dogs, 4 wasps, 7 beetles?\n",
+    "reference_answer": "96",
+    "generator_seed": 20261212,
+    "generator_index": 39,
+    "animals": [
+      [
+        "human",
+        9
+      ],
+      [
+        "dog",
+        3
+      ],
+      [
+        "wasp",
+        4
+      ],
+      [
+        "beetle",
+        7
+      ]
+    ],
+    "target": "human",
+    "count": 2
+  },
+  {
+    "id": "LC11",
+    "stratum": "other_2",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 humans, 3 cows, 2 horses, 2 elephants?\n",
+    "reference_answer": "44",
+    "generator_seed": 20261212,
+    "generator_index": 55,
+    "animals": [
+      [
+        "human",
+        8
+      ],
+      [
+        "cow",
+        3
+      ],
+      [
+        "horse",
+        2
+      ],
+      [
+        "elephant",
+        2
+      ]
+    ],
+    "target": "human",
+    "count": 2
+  },
+  {
+    "id": "LC12",
+    "stratum": "other_2",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 chickens, 2 insects, 6 sheeps, 4 deers?\n",
+    "reference_answer": "66",
+    "generator_seed": 20261212,
+    "generator_index": 64,
+    "animals": [
+      [
+        "chicken",
+        7
+      ],
+      [
+        "insect",
+        2
+      ],
+      [
+        "sheep",
+        6
+      ],
+      [
+        "deer",
+        4
+      ]
+    ],
+    "target": "chicken",
+    "count": 2
+  },
+  {
+    "id": "LC13",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 9 cats, 2 beetles, 8 elephants?\n",
+    "reference_answer": "120",
+    "generator_seed": 20261212,
+    "generator_index": 153,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "cat",
+        9
+      ],
+      [
+        "beetle",
+        2
+      ],
+      [
+        "elephant",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC14",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 2 bees, 7 dogs, 2 crabs?\n",
+    "reference_answer": "100",
+    "generator_seed": 20261212,
+    "generator_index": 164,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "bee",
+        2
+      ],
+      [
+        "dog",
+        7
+      ],
+      [
+        "crab",
+        2
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC15",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 starfishs, 6 giraffes, 4 cats, 7 praying mantiss?\n",
+    "reference_answer": "97",
+    "generator_seed": 20261212,
+    "generator_index": 228,
+    "animals": [
+      [
+        "starfish",
+        3
+      ],
+      [
+        "giraffe",
+        6
+      ],
+      [
+        "cat",
+        4
+      ],
+      [
+        "praying mantis",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC16",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 starfishs, 8 ants, 4 dogs, 2 grasshoppers?\n",
+    "reference_answer": "106",
+    "generator_seed": 20261212,
+    "generator_index": 230,
+    "animals": [
+      [
+        "starfish",
+        6
+      ],
+      [
+        "ant",
+        8
+      ],
+      [
+        "dog",
+        4
+      ],
+      [
+        "grasshopper",
+        2
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC17",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 starfishs, 8 snakes, 8 scorpions, 7 praying mantiss?\n",
+    "reference_answer": "136",
+    "generator_seed": 20261212,
+    "generator_index": 253,
+    "animals": [
+      [
+        "starfish",
+        6
+      ],
+      [
+        "snake",
+        8
+      ],
+      [
+        "scorpion",
+        8
+      ],
+      [
+        "praying mantis",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC18",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 7 cows, 3 cockroachs, 7 chickens?\n",
+    "reference_answer": "70",
+    "generator_seed": 20261212,
+    "generator_index": 295,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "cow",
+        7
+      ],
+      [
+        "cockroach",
+        3
+      ],
+      [
+        "chicken",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC19",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 5 sea slugs, 4 lobsters, 4 butterflys?\n",
+    "reference_answer": "74",
+    "generator_seed": 20261212,
+    "generator_index": 349,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "sea slug",
+        5
+      ],
+      [
+        "lobster",
+        4
+      ],
+      [
+        "butterfly",
+        4
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC20",
+    "stratum": "starfish_5",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 starfishs, 3 tigers, 4 ducks, 3 flatworms?\n",
+    "reference_answer": "35",
+    "generator_seed": 20261212,
+    "generator_index": 429,
+    "animals": [
+      [
+        "starfish",
+        3
+      ],
+      [
+        "tiger",
+        3
+      ],
+      [
+        "duck",
+        4
+      ],
+      [
+        "flatworm",
+        3
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC21",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 starfishs, 6 scorpions, 6 woodlouses, 3 tigers?\n",
+    "reference_answer": "164",
+    "generator_seed": 61304217,
+    "generator_index": 9,
+    "animals": [
+      [
+        "starfish",
+        4
+      ],
+      [
+        "scorpion",
+        6
+      ],
+      [
+        "woodlouse",
+        6
+      ],
+      [
+        "tiger",
+        3
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC22",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 starfishs, 7 cats, 6 beetles, 4 crickets?\n",
+    "reference_answer": "108",
+    "generator_seed": 61304217,
+    "generator_index": 39,
+    "animals": [
+      [
+        "starfish",
+        4
+      ],
+      [
+        "cat",
+        7
+      ],
+      [
+        "beetle",
+        6
+      ],
+      [
+        "cricket",
+        4
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC23",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 8 shrimps, 4 praying mantiss, 8 wasps?\n",
+    "reference_answer": "192",
+    "generator_seed": 61304217,
+    "generator_index": 44,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "shrimp",
+        8
+      ],
+      [
+        "praying mantis",
+        4
+      ],
+      [
+        "wasp",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC24",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 8 chickens, 5 wasps, 9 cockroachs?\n",
+    "reference_answer": "110",
+    "generator_seed": 61304217,
+    "generator_index": 54,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "chicken",
+        8
+      ],
+      [
+        "wasp",
+        5
+      ],
+      [
+        "cockroach",
+        9
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC25",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 starfishs, 2 birds, 2 sea slugs, 5 dogs?\n",
+    "reference_answer": "39",
+    "generator_seed": 61304217,
+    "generator_index": 58,
+    "animals": [
+      [
+        "starfish",
+        3
+      ],
+      [
+        "bird",
+        2
+      ],
+      [
+        "sea slug",
+        2
+      ],
+      [
+        "dog",
+        5
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC26",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 3 humans, 4 giraffes, 8 beetles?\n",
+    "reference_answer": "80",
+    "generator_seed": 61304217,
+    "generator_index": 82,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "human",
+        3
+      ],
+      [
+        "giraffe",
+        4
+      ],
+      [
+        "beetle",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC27",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 5 bees, 7 birds, 2 woodlouses?\n",
+    "reference_answer": "82",
+    "generator_seed": 61304217,
+    "generator_index": 91,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "bee",
+        5
+      ],
+      [
+        "bird",
+        7
+      ],
+      [
+        "woodlouse",
+        2
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC28",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 starfishs, 5 wasps, 8 sheeps, 8 grasshoppers?\n",
+    "reference_answer": "140",
+    "generator_seed": 61304217,
+    "generator_index": 94,
+    "animals": [
+      [
+        "starfish",
+        6
+      ],
+      [
+        "wasp",
+        5
+      ],
+      [
+        "sheep",
+        8
+      ],
+      [
+        "grasshopper",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC29",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 5 jellyfishs, 4 elephants, 5 crabs?\n",
+    "reference_answer": "106",
+    "generator_seed": 61304217,
+    "generator_index": 128,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "jellyfish",
+        5
+      ],
+      [
+        "elephant",
+        4
+      ],
+      [
+        "crab",
+        5
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC30",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 starfishs, 2 lions, 9 deers, 9 humans?\n",
+    "reference_answer": "87",
+    "generator_seed": 61304217,
+    "generator_index": 135,
+    "animals": [
+      [
+        "starfish",
+        5
+      ],
+      [
+        "lion",
+        2
+      ],
+      [
+        "deer",
+        9
+      ],
+      [
+        "human",
+        9
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC31",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 starfishs, 4 cats, 3 grasshoppers, 7 beetles?\n",
+    "reference_answer": "96",
+    "generator_seed": 61304217,
+    "generator_index": 210,
+    "animals": [
+      [
+        "starfish",
+        4
+      ],
+      [
+        "cat",
+        4
+      ],
+      [
+        "grasshopper",
+        3
+      ],
+      [
+        "beetle",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC32",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 starfishs, 8 horses, 2 jellyfishs, 7 wasps?\n",
+    "reference_answer": "109",
+    "generator_seed": 61304217,
+    "generator_index": 211,
+    "animals": [
+      [
+        "starfish",
+        7
+      ],
+      [
+        "horse",
+        8
+      ],
+      [
+        "jellyfish",
+        2
+      ],
+      [
+        "wasp",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC33",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 starfishs, 6 praying mantiss, 4 ants, 8 woodlouses?\n",
+    "reference_answer": "187",
+    "generator_seed": 61304217,
+    "generator_index": 238,
+    "animals": [
+      [
+        "starfish",
+        3
+      ],
+      [
+        "praying mantis",
+        6
+      ],
+      [
+        "ant",
+        4
+      ],
+      [
+        "woodlouse",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC34",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 9 snakes, 4 cows, 5 deers?\n",
+    "reference_answer": "76",
+    "generator_seed": 61304217,
+    "generator_index": 243,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "snake",
+        9
+      ],
+      [
+        "cow",
+        4
+      ],
+      [
+        "deer",
+        5
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC35",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 starfishs, 5 lions, 9 wasps, 3 praying mantiss?\n",
+    "reference_answer": "137",
+    "generator_seed": 61304217,
+    "generator_index": 273,
+    "animals": [
+      [
+        "starfish",
+        9
+      ],
+      [
+        "lion",
+        5
+      ],
+      [
+        "wasp",
+        9
+      ],
+      [
+        "praying mantis",
+        3
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC36",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 9 cockroachs, 6 ducks, 9 bees?\n",
+    "reference_answer": "160",
+    "generator_seed": 61304217,
+    "generator_index": 309,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "cockroach",
+        9
+      ],
+      [
+        "duck",
+        6
+      ],
+      [
+        "bee",
+        9
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC37",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 starfishs, 4 beetles, 4 lions, 8 cows?\n",
+    "reference_answer": "112",
+    "generator_seed": 61304217,
+    "generator_index": 331,
+    "animals": [
+      [
+        "starfish",
+        8
+      ],
+      [
+        "beetle",
+        4
+      ],
+      [
+        "lion",
+        4
+      ],
+      [
+        "cow",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC38",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 starfishs, 6 butterflys, 8 scorpions, 9 flatworms?\n",
+    "reference_answer": "110",
+    "generator_seed": 61304217,
+    "generator_index": 364,
+    "animals": [
+      [
+        "starfish",
+        2
+      ],
+      [
+        "butterfly",
+        6
+      ],
+      [
+        "scorpion",
+        8
+      ],
+      [
+        "flatworm",
+        9
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC39",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 starfishs, 4 jellyfishs, 2 ants, 8 chickens?\n",
+    "reference_answer": "63",
+    "generator_seed": 61304217,
+    "generator_index": 419,
+    "animals": [
+      [
+        "starfish",
+        7
+      ],
+      [
+        "jellyfish",
+        4
+      ],
+      [
+        "ant",
+        2
+      ],
+      [
+        "chicken",
+        8
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC40",
+    "stratum": "starfish_first",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 starfishs, 6 ants, 5 praying mantiss, 7 sea slugs?\n",
+    "reference_answer": "91",
+    "generator_seed": 61304217,
+    "generator_index": 439,
+    "animals": [
+      [
+        "starfish",
+        5
+      ],
+      [
+        "ant",
+        6
+      ],
+      [
+        "praying mantis",
+        5
+      ],
+      [
+        "sea slug",
+        7
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC41",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 ducks, 4 starfishs, 2 sea slugs, 3 praying mantiss?\n",
+    "reference_answer": "54",
+    "generator_seed": 61304217,
+    "generator_index": 10007,
+    "animals": [
+      [
+        "duck",
+        8
+      ],
+      [
+        "starfish",
+        4
+      ],
+      [
+        "sea slug",
+        2
+      ],
+      [
+        "praying mantis",
+        3
+      ]
+    ],
+    "target": "duck",
+    "count": 2
+  },
+  {
+    "id": "LC42",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 snakes, 2 dogs, 7 starfishs, 9 jellyfishs?\n",
+    "reference_answer": "43",
+    "generator_seed": 61304217,
+    "generator_index": 10013,
+    "animals": [
+      [
+        "snake",
+        6
+      ],
+      [
+        "dog",
+        2
+      ],
+      [
+        "starfish",
+        7
+      ],
+      [
+        "jellyfish",
+        9
+      ]
+    ],
+    "target": "snake",
+    "count": 0
+  },
+  {
+    "id": "LC43",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 dogs, 3 beetles, 8 starfishs, 6 jellyfishs?\n",
+    "reference_answer": "74",
+    "generator_seed": 61304217,
+    "generator_index": 10026,
+    "animals": [
+      [
+        "dog",
+        4
+      ],
+      [
+        "beetle",
+        3
+      ],
+      [
+        "starfish",
+        8
+      ],
+      [
+        "jellyfish",
+        6
+      ]
+    ],
+    "target": "dog",
+    "count": 4
+  },
+  {
+    "id": "LC44",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 beetles, 7 deers, 6 starfishs, 2 horses?\n",
+    "reference_answer": "120",
+    "generator_seed": 61304217,
+    "generator_index": 10037,
+    "animals": [
+      [
+        "beetle",
+        9
+      ],
+      [
+        "deer",
+        7
+      ],
+      [
+        "starfish",
+        6
+      ],
+      [
+        "horse",
+        2
+      ]
+    ],
+    "target": "beetle",
+    "count": 6
+  },
+  {
+    "id": "LC45",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 flatworms, 2 horses, 9 starfishs, 3 fireflys?\n",
+    "reference_answer": "71",
+    "generator_seed": 61304217,
+    "generator_index": 10041,
+    "animals": [
+      [
+        "flatworm",
+        4
+      ],
+      [
+        "horse",
+        2
+      ],
+      [
+        "starfish",
+        9
+      ],
+      [
+        "firefly",
+        3
+      ]
+    ],
+    "target": "flatworm",
+    "count": 0
+  },
+  {
+    "id": "LC46",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 deers, 2 cows, 7 giraffes, 3 starfishs?\n",
+    "reference_answer": "59",
+    "generator_seed": 61304217,
+    "generator_index": 10049,
+    "animals": [
+      [
+        "deer",
+        2
+      ],
+      [
+        "cow",
+        2
+      ],
+      [
+        "giraffe",
+        7
+      ],
+      [
+        "starfish",
+        3
+      ]
+    ],
+    "target": "deer",
+    "count": 4
+  },
+  {
+    "id": "LC47",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 elephants, 4 bees, 4 starfishs, 3 tigers?\n",
+    "reference_answer": "76",
+    "generator_seed": 61304217,
+    "generator_index": 10054,
+    "animals": [
+      [
+        "elephant",
+        5
+      ],
+      [
+        "bee",
+        4
+      ],
+      [
+        "starfish",
+        4
+      ],
+      [
+        "tiger",
+        3
+      ]
+    ],
+    "target": "elephant",
+    "count": 4
+  },
+  {
+    "id": "LC48",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 scorpions, 6 deers, 2 beetles, 6 starfishs?\n",
+    "reference_answer": "130",
+    "generator_seed": 61304217,
+    "generator_index": 10055,
+    "animals": [
+      [
+        "scorpion",
+        8
+      ],
+      [
+        "deer",
+        6
+      ],
+      [
+        "beetle",
+        2
+      ],
+      [
+        "starfish",
+        6
+      ]
+    ],
+    "target": "scorpion",
+    "count": 8
+  },
+  {
+    "id": "LC49",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 jellyfishs, 3 cows, 9 horses, 7 starfishs?\n",
+    "reference_answer": "83",
+    "generator_seed": 61304217,
+    "generator_index": 10059,
+    "animals": [
+      [
+        "jellyfish",
+        5
+      ],
+      [
+        "cow",
+        3
+      ],
+      [
+        "horse",
+        9
+      ],
+      [
+        "starfish",
+        7
+      ]
+    ],
+    "target": "jellyfish",
+    "count": 0
+  },
+  {
+    "id": "LC50",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 ducks, 4 lobsters, 3 starfishs, 7 beetles?\n",
+    "reference_answer": "113",
+    "generator_seed": 61304217,
+    "generator_index": 10063,
+    "animals": [
+      [
+        "duck",
+        8
+      ],
+      [
+        "lobster",
+        4
+      ],
+      [
+        "starfish",
+        3
+      ],
+      [
+        "beetle",
+        7
+      ]
+    ],
+    "target": "duck",
+    "count": 2
+  },
+  {
+    "id": "LC51",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 wasps, 3 giraffes, 5 ducks, 5 starfishs?\n",
+    "reference_answer": "59",
+    "generator_seed": 61304217,
+    "generator_index": 10069,
+    "animals": [
+      [
+        "wasp",
+        2
+      ],
+      [
+        "giraffe",
+        3
+      ],
+      [
+        "duck",
+        5
+      ],
+      [
+        "starfish",
+        5
+      ]
+    ],
+    "target": "wasp",
+    "count": 6
+  },
+  {
+    "id": "LC52",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 crabs, 6 lobsters, 6 chickens, 7 starfishs?\n",
+    "reference_answer": "187",
+    "generator_seed": 61304217,
+    "generator_index": 10091,
+    "animals": [
+      [
+        "crab",
+        8
+      ],
+      [
+        "lobster",
+        6
+      ],
+      [
+        "chicken",
+        6
+      ],
+      [
+        "starfish",
+        7
+      ]
+    ],
+    "target": "crab",
+    "count": 10
+  },
+  {
+    "id": "LC53",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 tigers, 4 sea slugs, 4 starfishs, 4 leechs?\n",
+    "reference_answer": "28",
+    "generator_seed": 61304217,
+    "generator_index": 10102,
+    "animals": [
+      [
+        "tiger",
+        2
+      ],
+      [
+        "sea slug",
+        4
+      ],
+      [
+        "starfish",
+        4
+      ],
+      [
+        "leech",
+        4
+      ]
+    ],
+    "target": "tiger",
+    "count": 4
+  },
+  {
+    "id": "LC54",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 tigers, 5 fireflys, 3 starfishs, 6 praying mantiss?\n",
+    "reference_answer": "101",
+    "generator_seed": 61304217,
+    "generator_index": 10112,
+    "animals": [
+      [
+        "tiger",
+        5
+      ],
+      [
+        "firefly",
+        5
+      ],
+      [
+        "starfish",
+        3
+      ],
+      [
+        "praying mantis",
+        6
+      ]
+    ],
+    "target": "tiger",
+    "count": 4
+  },
+  {
+    "id": "LC55",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 flatworms, 2 starfishs, 8 horses, 8 cows?\n",
+    "reference_answer": "74",
+    "generator_seed": 61304217,
+    "generator_index": 10118,
+    "animals": [
+      [
+        "flatworm",
+        6
+      ],
+      [
+        "starfish",
+        2
+      ],
+      [
+        "horse",
+        8
+      ],
+      [
+        "cow",
+        8
+      ]
+    ],
+    "target": "flatworm",
+    "count": 0
+  },
+  {
+    "id": "LC56",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 elephants, 8 starfishs, 4 cockroachs, 2 beetles?\n",
+    "reference_answer": "108",
+    "generator_seed": 61304217,
+    "generator_index": 10141,
+    "animals": [
+      [
+        "elephant",
+        8
+      ],
+      [
+        "starfish",
+        8
+      ],
+      [
+        "cockroach",
+        4
+      ],
+      [
+        "beetle",
+        2
+      ]
+    ],
+    "target": "elephant",
+    "count": 4
+  },
+  {
+    "id": "LC57",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 spiders, 2 tigers, 8 starfishs, 9 sea slugs?\n",
+    "reference_answer": "80",
+    "generator_seed": 61304217,
+    "generator_index": 10163,
+    "animals": [
+      [
+        "spider",
+        4
+      ],
+      [
+        "tiger",
+        2
+      ],
+      [
+        "starfish",
+        8
+      ],
+      [
+        "sea slug",
+        9
+      ]
+    ],
+    "target": "spider",
+    "count": 8
+  },
+  {
+    "id": "LC58",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 shrimps, 8 starfishs, 8 lions, 8 beetles?\n",
+    "reference_answer": "200",
+    "generator_seed": 61304217,
+    "generator_index": 10179,
+    "animals": [
+      [
+        "shrimp",
+        8
+      ],
+      [
+        "starfish",
+        8
+      ],
+      [
+        "lion",
+        8
+      ],
+      [
+        "beetle",
+        8
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC59",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 sheeps, 3 cockroachs, 8 praying mantiss, 4 starfishs?\n",
+    "reference_answer": "106",
+    "generator_seed": 61304217,
+    "generator_index": 10181,
+    "animals": [
+      [
+        "sheep",
+        5
+      ],
+      [
+        "cockroach",
+        3
+      ],
+      [
+        "praying mantis",
+        8
+      ],
+      [
+        "starfish",
+        4
+      ]
+    ],
+    "target": "sheep",
+    "count": 4
+  },
+  {
+    "id": "LC60",
+    "stratum": "starfish_later",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 horses, 5 tigers, 4 starfishs, 3 grasshoppers?\n",
+    "reference_answer": "94",
+    "generator_seed": 61304217,
+    "generator_index": 10194,
+    "animals": [
+      [
+        "horse",
+        9
+      ],
+      [
+        "tiger",
+        5
+      ],
+      [
+        "starfish",
+        4
+      ],
+      [
+        "grasshopper",
+        3
+      ]
+    ],
+    "target": "horse",
+    "count": 4
+  },
+  {
+    "id": "LC61",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 grasshoppers, 2 cats, 4 deers, 3 giraffes?\n",
+    "reference_answer": "90",
+    "generator_seed": 61304217,
+    "generator_index": 20000,
+    "animals": [
+      [
+        "grasshopper",
+        9
+      ],
+      [
+        "cat",
+        2
+      ],
+      [
+        "deer",
+        4
+      ],
+      [
+        "giraffe",
+        3
+      ]
+    ],
+    "target": "grasshopper",
+    "count": 6
+  },
+  {
+    "id": "LC62",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 bees, 8 butterflys, 9 tigers, 4 cockroachs?\n",
+    "reference_answer": "120",
+    "generator_seed": 61304217,
+    "generator_index": 20002,
+    "animals": [
+      [
+        "bee",
+        2
+      ],
+      [
+        "butterfly",
+        8
+      ],
+      [
+        "tiger",
+        9
+      ],
+      [
+        "cockroach",
+        4
+      ]
+    ],
+    "target": "bee",
+    "count": 6
+  },
+  {
+    "id": "LC63",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 butterflys, 5 humans, 9 birds, 6 shrimps?\n",
+    "reference_answer": "124",
+    "generator_seed": 61304217,
+    "generator_index": 20004,
+    "animals": [
+      [
+        "butterfly",
+        6
+      ],
+      [
+        "human",
+        5
+      ],
+      [
+        "bird",
+        9
+      ],
+      [
+        "shrimp",
+        6
+      ]
+    ],
+    "target": "butterfly",
+    "count": 6
+  },
+  {
+    "id": "LC64",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 ants, 2 sheeps, 2 crabs, 6 leechs?\n",
+    "reference_answer": "58",
+    "generator_seed": 61304217,
+    "generator_index": 20005,
+    "animals": [
+      [
+        "ant",
+        5
+      ],
+      [
+        "sheep",
+        2
+      ],
+      [
+        "crab",
+        2
+      ],
+      [
+        "leech",
+        6
+      ]
+    ],
+    "target": "ant",
+    "count": 6
+  },
+  {
+    "id": "LC65",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 cockroachs, 4 cows, 7 insects, 8 butterflys?\n",
+    "reference_answer": "124",
+    "generator_seed": 61304217,
+    "generator_index": 20006,
+    "animals": [
+      [
+        "cockroach",
+        3
+      ],
+      [
+        "cow",
+        4
+      ],
+      [
+        "insect",
+        7
+      ],
+      [
+        "butterfly",
+        8
+      ]
+    ],
+    "target": "cockroach",
+    "count": 6
+  },
+  {
+    "id": "LC66",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 ants, 9 spiders, 9 cows, 3 tigers?\n",
+    "reference_answer": "162",
+    "generator_seed": 61304217,
+    "generator_index": 20007,
+    "animals": [
+      [
+        "ant",
+        7
+      ],
+      [
+        "spider",
+        9
+      ],
+      [
+        "cow",
+        9
+      ],
+      [
+        "tiger",
+        3
+      ]
+    ],
+    "target": "ant",
+    "count": 6
+  },
+  {
+    "id": "LC67",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 grasshoppers, 9 flatworms, 3 chickens, 9 ants?\n",
+    "reference_answer": "78",
+    "generator_seed": 61304217,
+    "generator_index": 20008,
+    "animals": [
+      [
+        "grasshopper",
+        3
+      ],
+      [
+        "flatworm",
+        9
+      ],
+      [
+        "chicken",
+        3
+      ],
+      [
+        "ant",
+        9
+      ]
+    ],
+    "target": "grasshopper",
+    "count": 6
+  },
+  {
+    "id": "LC68",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 praying mantiss, 8 snakes, 7 beetles, 8 flatworms?\n",
+    "reference_answer": "96",
+    "generator_seed": 61304217,
+    "generator_index": 20010,
+    "animals": [
+      [
+        "praying mantis",
+        9
+      ],
+      [
+        "snake",
+        8
+      ],
+      [
+        "beetle",
+        7
+      ],
+      [
+        "flatworm",
+        8
+      ]
+    ],
+    "target": "praying mantis",
+    "count": 6
+  },
+  {
+    "id": "LC69",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 praying mantiss, 6 sheeps, 5 jellyfishs, 6 lions?\n",
+    "reference_answer": "72",
+    "generator_seed": 61304217,
+    "generator_index": 20011,
+    "animals": [
+      [
+        "praying mantis",
+        4
+      ],
+      [
+        "sheep",
+        6
+      ],
+      [
+        "jellyfish",
+        5
+      ],
+      [
+        "lion",
+        6
+      ]
+    ],
+    "target": "praying mantis",
+    "count": 6
+  },
+  {
+    "id": "LC70",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 ants, 7 flatworms, 6 scorpions, 2 shrimps?\n",
+    "reference_answer": "86",
+    "generator_seed": 61304217,
+    "generator_index": 20012,
+    "animals": [
+      [
+        "ant",
+        3
+      ],
+      [
+        "flatworm",
+        7
+      ],
+      [
+        "scorpion",
+        6
+      ],
+      [
+        "shrimp",
+        2
+      ]
+    ],
+    "target": "ant",
+    "count": 6
+  },
+  {
+    "id": "LC71",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 shrimps, 7 lions, 3 fireflys, 7 dogs?\n",
+    "reference_answer": "154",
+    "generator_seed": 61304217,
+    "generator_index": 20014,
+    "animals": [
+      [
+        "shrimp",
+        8
+      ],
+      [
+        "lion",
+        7
+      ],
+      [
+        "firefly",
+        3
+      ],
+      [
+        "dog",
+        7
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC72",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 crabs, 3 deers, 4 beetles, 6 insects?\n",
+    "reference_answer": "142",
+    "generator_seed": 61304217,
+    "generator_index": 20016,
+    "animals": [
+      [
+        "crab",
+        7
+      ],
+      [
+        "deer",
+        3
+      ],
+      [
+        "beetle",
+        4
+      ],
+      [
+        "insect",
+        6
+      ]
+    ],
+    "target": "crab",
+    "count": 10
+  },
+  {
+    "id": "LC73",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 shrimps, 6 birds, 6 leechs, 2 cows?\n",
+    "reference_answer": "60",
+    "generator_seed": 61304217,
+    "generator_index": 20017,
+    "animals": [
+      [
+        "shrimp",
+        4
+      ],
+      [
+        "bird",
+        6
+      ],
+      [
+        "leech",
+        6
+      ],
+      [
+        "cow",
+        2
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC74",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 lobsters, 6 wasps, 2 cows, 4 flatworms?\n",
+    "reference_answer": "74",
+    "generator_seed": 61304217,
+    "generator_index": 20020,
+    "animals": [
+      [
+        "lobster",
+        3
+      ],
+      [
+        "wasp",
+        6
+      ],
+      [
+        "cow",
+        2
+      ],
+      [
+        "flatworm",
+        4
+      ]
+    ],
+    "target": "lobster",
+    "count": 10
+  },
+  {
+    "id": "LC75",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 ants, 2 sheeps, 5 sea slugs, 5 fireflys?\n",
+    "reference_answer": "92",
+    "generator_seed": 61304217,
+    "generator_index": 20022,
+    "animals": [
+      [
+        "ant",
+        9
+      ],
+      [
+        "sheep",
+        2
+      ],
+      [
+        "sea slug",
+        5
+      ],
+      [
+        "firefly",
+        5
+      ]
+    ],
+    "target": "ant",
+    "count": 6
+  },
+  {
+    "id": "LC76",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 lobsters, 7 shrimps, 2 chickens, 9 grasshoppers?\n",
+    "reference_answer": "178",
+    "generator_seed": 61304217,
+    "generator_index": 20023,
+    "animals": [
+      [
+        "lobster",
+        5
+      ],
+      [
+        "shrimp",
+        7
+      ],
+      [
+        "chicken",
+        2
+      ],
+      [
+        "grasshopper",
+        9
+      ]
+    ],
+    "target": "lobster",
+    "count": 10
+  },
+  {
+    "id": "LC77",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 cockroachs, 9 birds, 3 snakes, 7 cats?\n",
+    "reference_answer": "58",
+    "generator_seed": 61304217,
+    "generator_index": 20024,
+    "animals": [
+      [
+        "cockroach",
+        2
+      ],
+      [
+        "bird",
+        9
+      ],
+      [
+        "snake",
+        3
+      ],
+      [
+        "cat",
+        7
+      ]
+    ],
+    "target": "cockroach",
+    "count": 6
+  },
+  {
+    "id": "LC78",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 praying mantiss, 3 horses, 8 shrimps, 4 sheeps?\n",
+    "reference_answer": "138",
+    "generator_seed": 61304217,
+    "generator_index": 20026,
+    "animals": [
+      [
+        "praying mantis",
+        5
+      ],
+      [
+        "horse",
+        3
+      ],
+      [
+        "shrimp",
+        8
+      ],
+      [
+        "sheep",
+        4
+      ]
+    ],
+    "target": "praying mantis",
+    "count": 6
+  },
+  {
+    "id": "LC79",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 scorpions, 6 crabs, 7 dogs, 5 jellyfishs?\n",
+    "reference_answer": "144",
+    "generator_seed": 61304217,
+    "generator_index": 20027,
+    "animals": [
+      [
+        "scorpion",
+        7
+      ],
+      [
+        "crab",
+        6
+      ],
+      [
+        "dog",
+        7
+      ],
+      [
+        "jellyfish",
+        5
+      ]
+    ],
+    "target": "scorpion",
+    "count": 8
+  },
+  {
+    "id": "LC80",
+    "stratum": "other_counts",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 butterflys, 9 ants, 4 crickets, 9 flatworms?\n",
+    "reference_answer": "120",
+    "generator_seed": 61304217,
+    "generator_index": 20031,
+    "animals": [
+      [
+        "butterfly",
+        7
+      ],
+      [
+        "ant",
+        9
+      ],
+      [
+        "cricket",
+        4
+      ],
+      [
+        "flatworm",
+        9
+      ]
+    ],
+    "target": "butterfly",
+    "count": 6
+  },
+  {
+    "id": "LC81",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 8 cows, 5 woodlouses, 8 lions, 9 starfishs?\n",
+    "reference_answer": "179",
+    "generator_seed": 61304217,
+    "generator_index": 30000,
+    "animals": [
+      [
+        "cow",
+        8
+      ],
+      [
+        "woodlouse",
+        5
+      ],
+      [
+        "lion",
+        8
+      ],
+      [
+        "starfish",
+        9
+      ]
+    ],
+    "target": "cow",
+    "count": 4
+  },
+  {
+    "id": "LC82",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 praying mantiss, 6 humans, 5 bees, 9 shrimps?\n",
+    "reference_answer": "144",
+    "generator_seed": 61304217,
+    "generator_index": 30001,
+    "animals": [
+      [
+        "praying mantis",
+        2
+      ],
+      [
+        "human",
+        6
+      ],
+      [
+        "bee",
+        5
+      ],
+      [
+        "shrimp",
+        9
+      ]
+    ],
+    "target": "praying mantis",
+    "count": 6
+  },
+  {
+    "id": "LC83",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 cows, 7 beetles, 4 snakes, 6 dogs?\n",
+    "reference_answer": "78",
+    "generator_seed": 61304217,
+    "generator_index": 30002,
+    "animals": [
+      [
+        "cow",
+        3
+      ],
+      [
+        "beetle",
+        7
+      ],
+      [
+        "snake",
+        4
+      ],
+      [
+        "dog",
+        6
+      ]
+    ],
+    "target": "cow",
+    "count": 4
+  },
+  {
+    "id": "LC84",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 shrimps, 2 snakes, 4 ducks, 6 cows?\n",
+    "reference_answer": "62",
+    "generator_seed": 61304217,
+    "generator_index": 30003,
+    "animals": [
+      [
+        "shrimp",
+        3
+      ],
+      [
+        "snake",
+        2
+      ],
+      [
+        "duck",
+        4
+      ],
+      [
+        "cow",
+        6
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC85",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 wasps, 9 lobsters, 7 chickens, 4 sheeps?\n",
+    "reference_answer": "132",
+    "generator_seed": 61304217,
+    "generator_index": 30004,
+    "animals": [
+      [
+        "wasp",
+        2
+      ],
+      [
+        "lobster",
+        9
+      ],
+      [
+        "chicken",
+        7
+      ],
+      [
+        "sheep",
+        4
+      ]
+    ],
+    "target": "wasp",
+    "count": 6
+  },
+  {
+    "id": "LC86",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 shrimps, 2 cockroachs, 5 grasshoppers, 8 butterflys?\n",
+    "reference_answer": "180",
+    "generator_seed": 61304217,
+    "generator_index": 30005,
+    "animals": [
+      [
+        "shrimp",
+        9
+      ],
+      [
+        "cockroach",
+        2
+      ],
+      [
+        "grasshopper",
+        5
+      ],
+      [
+        "butterfly",
+        8
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC87",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 ducks, 7 snakes, 2 shrimps, 8 starfishs?\n",
+    "reference_answer": "66",
+    "generator_seed": 61304217,
+    "generator_index": 30006,
+    "animals": [
+      [
+        "duck",
+        3
+      ],
+      [
+        "snake",
+        7
+      ],
+      [
+        "shrimp",
+        2
+      ],
+      [
+        "starfish",
+        8
+      ]
+    ],
+    "target": "duck",
+    "count": 2
+  },
+  {
+    "id": "LC88",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 scorpions, 8 sheeps, 9 ants, 8 wasps?\n",
+    "reference_answer": "174",
+    "generator_seed": 61304217,
+    "generator_index": 30007,
+    "animals": [
+      [
+        "scorpion",
+        5
+      ],
+      [
+        "sheep",
+        8
+      ],
+      [
+        "ant",
+        9
+      ],
+      [
+        "wasp",
+        8
+      ]
+    ],
+    "target": "scorpion",
+    "count": 8
+  },
+  {
+    "id": "LC89",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 chickens, 9 bees, 6 beetles, 4 ducks?\n",
+    "reference_answer": "106",
+    "generator_seed": 61304217,
+    "generator_index": 30008,
+    "animals": [
+      [
+        "chicken",
+        4
+      ],
+      [
+        "bee",
+        9
+      ],
+      [
+        "beetle",
+        6
+      ],
+      [
+        "duck",
+        4
+      ]
+    ],
+    "target": "chicken",
+    "count": 2
+  },
+  {
+    "id": "LC90",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 ducks, 5 lobsters, 6 bees, 9 fireflys?\n",
+    "reference_answer": "154",
+    "generator_seed": 61304217,
+    "generator_index": 30009,
+    "animals": [
+      [
+        "duck",
+        7
+      ],
+      [
+        "lobster",
+        5
+      ],
+      [
+        "bee",
+        6
+      ],
+      [
+        "firefly",
+        9
+      ]
+    ],
+    "target": "duck",
+    "count": 2
+  },
+  {
+    "id": "LC91",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 3 leechs, 2 starfishs, 7 horses, 3 butterflys?\n",
+    "reference_answer": "56",
+    "generator_seed": 61304217,
+    "generator_index": 30010,
+    "animals": [
+      [
+        "leech",
+        3
+      ],
+      [
+        "starfish",
+        2
+      ],
+      [
+        "horse",
+        7
+      ],
+      [
+        "butterfly",
+        3
+      ]
+    ],
+    "target": "leech",
+    "count": 0
+  },
+  {
+    "id": "LC92",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 scorpions, 8 crickets, 2 bees, 5 cats?\n",
+    "reference_answer": "96",
+    "generator_seed": 61304217,
+    "generator_index": 30011,
+    "animals": [
+      [
+        "scorpion",
+        2
+      ],
+      [
+        "cricket",
+        8
+      ],
+      [
+        "bee",
+        2
+      ],
+      [
+        "cat",
+        5
+      ]
+    ],
+    "target": "scorpion",
+    "count": 8
+  },
+  {
+    "id": "LC93",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 6 deers, 3 elephants, 6 jellyfishs, 4 shrimps?\n",
+    "reference_answer": "76",
+    "generator_seed": 61304217,
+    "generator_index": 30012,
+    "animals": [
+      [
+        "deer",
+        6
+      ],
+      [
+        "elephant",
+        3
+      ],
+      [
+        "jellyfish",
+        6
+      ],
+      [
+        "shrimp",
+        4
+      ]
+    ],
+    "target": "deer",
+    "count": 4
+  },
+  {
+    "id": "LC94",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 flatworms, 4 deers, 6 ducks, 5 snakes?\n",
+    "reference_answer": "28",
+    "generator_seed": 61304217,
+    "generator_index": 30013,
+    "animals": [
+      [
+        "flatworm",
+        2
+      ],
+      [
+        "deer",
+        4
+      ],
+      [
+        "duck",
+        6
+      ],
+      [
+        "snake",
+        5
+      ]
+    ],
+    "target": "flatworm",
+    "count": 0
+  },
+  {
+    "id": "LC95",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 2 shrimps, 6 bees, 2 humans, 7 ants?\n",
+    "reference_answer": "102",
+    "generator_seed": 61304217,
+    "generator_index": 30014,
+    "animals": [
+      [
+        "shrimp",
+        2
+      ],
+      [
+        "bee",
+        6
+      ],
+      [
+        "human",
+        2
+      ],
+      [
+        "ant",
+        7
+      ]
+    ],
+    "target": "shrimp",
+    "count": 10
+  },
+  {
+    "id": "LC96",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 5 starfishs, 9 sea slugs, 6 jellyfishs, 6 dogs?\n",
+    "reference_answer": "49",
+    "generator_seed": 61304217,
+    "generator_index": 30015,
+    "animals": [
+      [
+        "starfish",
+        5
+      ],
+      [
+        "sea slug",
+        9
+      ],
+      [
+        "jellyfish",
+        6
+      ],
+      [
+        "dog",
+        6
+      ]
+    ],
+    "target": "starfish",
+    "count": 5
+  },
+  {
+    "id": "LC97",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 butterflys, 2 elephants, 8 humans, 3 cows?\n",
+    "reference_answer": "90",
+    "generator_seed": 61304217,
+    "generator_index": 30016,
+    "animals": [
+      [
+        "butterfly",
+        9
+      ],
+      [
+        "elephant",
+        2
+      ],
+      [
+        "human",
+        8
+      ],
+      [
+        "cow",
+        3
+      ]
+    ],
+    "target": "butterfly",
+    "count": 6
+  },
+  {
+    "id": "LC98",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 4 sheeps, 3 ducks, 9 cows, 2 starfishs?\n",
+    "reference_answer": "68",
+    "generator_seed": 61304217,
+    "generator_index": 30017,
+    "animals": [
+      [
+        "sheep",
+        4
+      ],
+      [
+        "duck",
+        3
+      ],
+      [
+        "cow",
+        9
+      ],
+      [
+        "starfish",
+        2
+      ]
+    ],
+    "target": "sheep",
+    "count": 4
+  },
+  {
+    "id": "LC99",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 7 jellyfishs, 6 starfishs, 5 cows, 4 wasps?\n",
+    "reference_answer": "74",
+    "generator_seed": 61304217,
+    "generator_index": 30018,
+    "animals": [
+      [
+        "jellyfish",
+        7
+      ],
+      [
+        "starfish",
+        6
+      ],
+      [
+        "cow",
+        5
+      ],
+      [
+        "wasp",
+        4
+      ]
+    ],
+    "target": "jellyfish",
+    "count": 0
+  },
+  {
+    "id": "LC100",
+    "stratum": "unrestricted",
+    "question": "Your task is to count how many legs there are in total when given a list of animals.\n\nNow, how many legs are there in total if you have 9 cows, 5 jellyfishs, 9 dogs, 9 starfishs?\n",
+    "reference_answer": "117",
+    "generator_seed": 61304217,
+    "generator_index": 30019,
+    "animals": [
+      [
+        "cow",
+        9
+      ],
+      [
+        "jellyfish",
+        5
+      ],
+      [
+        "dog",
+        9
+      ],
+      [
+        "starfish",
+        9
+      ]
+    ],
+    "target": "cow",
+    "count": 4
+  }
+]

@@ -1,0 +1,883 @@
+{
+  "responses": 51200,
+  "two_digits": 33,
+  "base": {
+    "first": 32.41,
+    "direct": 32.41,
+    "strict": 32.41,
+    "cap": 6.17
+  },
+  "prorl": {
+    "first": 42.06,
+    "direct": 22.41,
+    "strict": 29.24,
+    "cap": 27.43
+  },
+  "0.0001": 17,
+  "LC60": [
+    82.88,
+    54.64,
+    30.29,
+    69.71,
+    25.11,
+    38.09
+  ],
+  "0.001": 17,
+  "auxiliary": {
+    "prefixes_by_retained_digit_count": {
+      "0": 1620,
+      "1": 284,
+      "2": 81,
+      "3": 14,
+      "4": 1
+    },
+    "retained_edges": 492,
+    "at_least_two": 14,
+    "conditional": {
+      "up": 13,
+      "down": 4,
+      "tied": 0
+    },
+    "share": {
+      "up": 12,
+      "down": 5,
+      "tied": 0
+    },
+    "occupancy": {
+      "up": 9,
+      "down": 8,
+      "tied": 0
+    },
+    "selected_draws": {
+      "base": {
+        "traversals": 655,
+        "strict_same_integer": 655
+      },
+      "prorl": {
+        "traversals": 328,
+        "strict_same_integer": 328
+      }
+    },
+    "recognition": {
+      "first": {
+        "base_percent": 32.41015625,
+        "prorl_percent": 42.05859375,
+        "delta_pp": 9.6484375,
+        "ci95_pp": [
+          7.09755859,
+          12.28125
+        ]
+      },
+      "direct": {
+        "base_percent": 32.41015625,
+        "prorl_percent": 22.40625,
+        "delta_pp": -10.00390625,
+        "ci95_pp": [
+          -12.25400391,
+          -7.72265625
+        ]
+      },
+      "strict": {
+        "base_percent": 32.41015625,
+        "prorl_percent": 29.2421875,
+        "delta_pp": -3.16796875,
+        "ci95_pp": [
+          -5.3671875,
+          -0.94140625
+        ]
+      }
+    },
+    "details": [
+      {
+        "problem": "LC12",
+        "slot": 2,
+        "animal": "insect",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          2,
+          6
+        ],
+        "base": {
+          "reach": 0.9219596677785624,
+          "conditional": 0.042087726294994354,
+          "occupancy": 0.03880318615248806,
+          "share": 0.04208772660857235,
+          "draws_by_digit": {
+            "2": 60,
+            "6": 2
+          },
+          "traversals": 62,
+          "strict_same_integer": 62
+        },
+        "prorl": {
+          "reach": 0.16719175334056224,
+          "conditional": 0.369579941034317,
+          "occupancy": 0.06179071834102907,
+          "share": 0.39731437474731407,
+          "draws_by_digit": {
+            "2": 5,
+            "6": 3
+          },
+          "traversals": 8,
+          "strict_same_integer": 8
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC13",
+        "slot": 4,
+        "animal": "elephant",
+        "format": "box",
+        "target": 4,
+        "retained_digits": [
+          4,
+          8
+        ],
+        "base": {
+          "reach": 0.8207138550799513,
+          "conditional": 0.8411310911178589,
+          "occupancy": 0.6903279404189437,
+          "share": 0.8411310660501996,
+          "draws_by_digit": {
+            "4": 42,
+            "8": 7
+          },
+          "traversals": 49,
+          "strict_same_integer": 49
+        },
+        "prorl": {
+          "reach": 0.2394562001684193,
+          "conditional": 0.7391716837882996,
+          "occupancy": 0.1769992426720386,
+          "share": 0.739171705817333,
+          "draws_by_digit": {
+            "8": 5,
+            "4": 11
+          },
+          "traversals": 16,
+          "strict_same_integer": 16
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC20",
+        "slot": 3,
+        "animal": "duck",
+        "format": "box",
+        "target": 2,
+        "retained_digits": [
+          2,
+          4
+        ],
+        "base": {
+          "reach": 0.20907505027290807,
+          "conditional": 0.6026856303215027,
+          "occupancy": 0.12600652845822746,
+          "share": 0.6026856123600718,
+          "draws_by_digit": {
+            "2": 4,
+            "4": 3
+          },
+          "traversals": 7,
+          "strict_same_integer": 7
+        },
+        "prorl": {
+          "reach": 0.14700082829790873,
+          "conditional": 0.9241418242454529,
+          "occupancy": 0.13584961362882197,
+          "share": 0.924141824245453,
+          "draws_by_digit": {
+            "2": 18,
+            "4": 3
+          },
+          "traversals": 21,
+          "strict_same_integer": 21
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC30",
+        "slot": 4,
+        "animal": "human",
+        "format": "box",
+        "target": 2,
+        "retained_digits": [
+          2,
+          4
+        ],
+        "base": {
+          "reach": 0.8436210944556066,
+          "conditional": 0.6970589756965637,
+          "occupancy": 0.5880536559772391,
+          "share": 0.6970589964705407,
+          "draws_by_digit": {
+            "2": 40,
+            "4": 13
+          },
+          "traversals": 53,
+          "strict_same_integer": 53
+        },
+        "prorl": {
+          "reach": 0.30134281516075134,
+          "conditional": 0.3973143994808197,
+          "occupancy": 0.11972783964345357,
+          "share": 0.3973143876399282,
+          "draws_by_digit": {
+            "2": 9,
+            "4": 6
+          },
+          "traversals": 15,
+          "strict_same_integer": 15
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC35",
+        "slot": 3,
+        "animal": "wasp",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          2,
+          6
+        ],
+        "base": {
+          "reach": 0.7351102781893815,
+          "conditional": 0.08544555306434631,
+          "occupancy": 0.06281190428317718,
+          "share": 0.09181537694932308,
+          "draws_by_digit": {
+            "2": 36,
+            "6": 6
+          },
+          "traversals": 42,
+          "strict_same_integer": 42
+        },
+        "prorl": {
+          "reach": 0.05133573338389397,
+          "conditional": 0.4481036365032196,
+          "occupancy": 0.023003728811882618,
+          "share": 0.44810362314869095,
+          "draws_by_digit": {
+            "6": 2,
+            "2": 1
+          },
+          "traversals": 3,
+          "strict_same_integer": 3
+        },
+        "at_least_two": false
+      },
+      {
+        "problem": "LC36",
+        "slot": 3,
+        "animal": "duck",
+        "format": "box",
+        "target": 2,
+        "retained_digits": [
+          2,
+          4
+        ],
+        "base": {
+          "reach": 0.5571106378838344,
+          "conditional": 0.8411310911178589,
+          "occupancy": 0.468603078716596,
+          "share": 0.8411310660501997,
+          "draws_by_digit": {
+            "2": 31,
+            "4": 5
+          },
+          "traversals": 36,
+          "strict_same_integer": 36
+        },
+        "prorl": {
+          "reach": 0.17601574381234641,
+          "conditional": 0.6970598101615906,
+          "occupancy": 0.12269350096728535,
+          "share": 0.6970598101615906,
+          "draws_by_digit": {
+            "4": 2,
+            "2": 10
+          },
+          "traversals": 12,
+          "strict_same_integer": 12
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC38",
+        "slot": 2,
+        "animal": "butterfly",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          4,
+          6
+        ],
+        "base": {
+          "reach": 0.6035161196044783,
+          "conditional": 0.13653214275836945,
+          "occupancy": 0.08239934899881579,
+          "share": 0.26082828205133823,
+          "draws_by_digit": {
+            "4": 16,
+            "6": 11
+          },
+          "traversals": 27,
+          "strict_same_integer": 27
+        },
+        "prorl": {
+          "reach": 0.08900824152574849,
+          "conditional": 0.9241418242454529,
+          "occupancy": 0.08225623869648507,
+          "share": 0.9241418242454528,
+          "draws_by_digit": {
+            "6": 6,
+            "4": 1
+          },
+          "traversals": 7,
+          "strict_same_integer": 7
+        },
+        "at_least_two": false
+      },
+      {
+        "problem": "LC57",
+        "slot": 2,
+        "animal": "tiger",
+        "format": "box",
+        "target": 4,
+        "retained_digits": [
+          4,
+          8
+        ],
+        "base": {
+          "reach": 0.7787086839256874,
+          "conditional": 0.34232035279273987,
+          "occupancy": 0.2665678314042115,
+          "share": 0.5,
+          "draws_by_digit": {
+            "8": 15,
+            "4": 20
+          },
+          "traversals": 35,
+          "strict_same_integer": 35
+        },
+        "prorl": {
+          "reach": 0.3312262024057624,
+          "conditional": 0.8670357465744019,
+          "occupancy": 0.28718495768788416,
+          "share": 0.8670357594942414,
+          "draws_by_digit": {
+            "4": 23,
+            "8": 2
+          },
+          "traversals": 25,
+          "strict_same_integer": 25
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC58",
+        "slot": 3,
+        "animal": "lion",
+        "format": "box",
+        "target": 4,
+        "retained_digits": [
+          4,
+          8
+        ],
+        "base": {
+          "reach": 0.6673243830081219,
+          "conditional": 0.4158558249473572,
+          "occupancy": 0.2775107318033287,
+          "share": 0.6513548535025199,
+          "draws_by_digit": {
+            "4": 17,
+            "8": 19
+          },
+          "traversals": 36,
+          "strict_same_integer": 36
+        },
+        "prorl": {
+          "reach": 0.3326189245733211,
+          "conditional": 0.8411310911178589,
+          "occupancy": 0.27977611895280635,
+          "share": 0.8411310660501996,
+          "draws_by_digit": {
+            "8": 4,
+            "4": 9
+          },
+          "traversals": 13,
+          "strict_same_integer": 13
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC60",
+        "slot": 4,
+        "animal": "grasshopper",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          4,
+          6
+        ],
+        "base": {
+          "reach": 0.8287753462791443,
+          "conditional": 0.3029409945011139,
+          "occupancy": 0.251070027619809,
+          "share": 0.30294100352945935,
+          "draws_by_digit": {
+            "4": 34,
+            "6": 18
+          },
+          "traversals": 52,
+          "strict_same_integer": 52
+        },
+        "prorl": {
+          "reach": 0.5463747781144299,
+          "conditional": 0.6970598101615906,
+          "occupancy": 0.38085589910952566,
+          "share": 0.6970598101615906,
+          "draws_by_digit": {
+            "6": 21,
+            "4": 15
+          },
+          "traversals": 36,
+          "strict_same_integer": 36
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC65",
+        "slot": 4,
+        "animal": "butterfly",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          4,
+          6,
+          8
+        ],
+        "base": {
+          "reach": 0.8589810729026794,
+          "conditional": 0.17709967494010925,
+          "occupancy": 0.15212526879077082,
+          "share": 0.20687059264865823,
+          "draws_by_digit": {
+            "8": 26,
+            "4": 15,
+            "6": 5
+          },
+          "traversals": 46,
+          "strict_same_integer": 46
+        },
+        "prorl": {
+          "reach": 0.40794548138253717,
+          "conditional": 0.8111534714698792,
+          "occupancy": 0.330906393393896,
+          "share": 0.811153483557008,
+          "draws_by_digit": {
+            "6": 24,
+            "8": 2,
+            "4": 5
+          },
+          "traversals": 31,
+          "strict_same_integer": 31
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC76",
+        "slot": 3,
+        "animal": "chicken",
+        "format": "box",
+        "target": 2,
+        "retained_digits": [
+          2,
+          4
+        ],
+        "base": {
+          "reach": 0.7639023435387315,
+          "conditional": 0.2919284999370575,
+          "occupancy": 0.22300486524766466,
+          "share": 0.30294018982488463,
+          "draws_by_digit": {
+            "4": 34,
+            "2": 10
+          },
+          "traversals": 44,
+          "strict_same_integer": 44
+        },
+        "prorl": {
+          "reach": 0.1297986994064546,
+          "conditional": 0.06248326227068901,
+          "occupancy": 0.00811024617740783,
+          "share": 0.062483265296676936,
+          "draws_by_digit": {
+            "4": 11,
+            "2": 1
+          },
+          "traversals": 12,
+          "strict_same_integer": 12
+        },
+        "at_least_two": false
+      },
+      {
+        "problem": "LC80",
+        "slot": 2,
+        "animal": "ant",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          2,
+          6
+        ],
+        "base": {
+          "reach": 0.7885742854066038,
+          "conditional": 0.18872198462486267,
+          "occupancy": 0.14882130416606715,
+          "share": 0.18872199024921626,
+          "draws_by_digit": {
+            "6": 10,
+            "2": 38
+          },
+          "traversals": 48,
+          "strict_same_integer": 48
+        },
+        "prorl": {
+          "reach": 0.5655089046796427,
+          "conditional": 0.6429377794265747,
+          "occupancy": 0.36358703942068393,
+          "share": 0.6970589958231864,
+          "draws_by_digit": {
+            "6": 19,
+            "2": 16
+          },
+          "traversals": 35,
+          "strict_same_integer": 35
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC86",
+        "slot": 3,
+        "animal": "grasshopper",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          4,
+          6
+        ],
+        "base": {
+          "reach": 0.8563510179519653,
+          "conditional": 0.2676967680454254,
+          "occupancy": 0.2292423998181512,
+          "share": 0.30294099960739546,
+          "draws_by_digit": {
+            "6": 9,
+            "4": 40
+          },
+          "traversals": 49,
+          "strict_same_integer": 49
+        },
+        "prorl": {
+          "reach": 0.522549985435468,
+          "conditional": 0.7772998809814453,
+          "occupancy": 0.4061780414858453,
+          "share": 0.7772998578161043,
+          "draws_by_digit": {
+            "4": 11,
+            "6": 21
+          },
+          "traversals": 32,
+          "strict_same_integer": 32
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC86",
+        "slot": 4,
+        "animal": "butterfly",
+        "format": "box",
+        "target": 6,
+        "retained_digits": [
+          4,
+          6
+        ],
+        "base": {
+          "reach": 0.8980587364992232,
+          "conditional": 0.09657405316829681,
+          "occupancy": 0.08672917216692944,
+          "share": 0.13296424483085398,
+          "draws_by_digit": {
+            "6": 3,
+            "4": 34
+          },
+          "traversals": 37,
+          "strict_same_integer": 37
+        },
+        "prorl": {
+          "reach": 0.1514700949192047,
+          "conditional": 0.5,
+          "occupancy": 0.07573504745960236,
+          "share": 0.5,
+          "draws_by_digit": {
+            "6": 3,
+            "4": 3
+          },
+          "traversals": 6,
+          "strict_same_integer": 6
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC99",
+        "slot": 1,
+        "animal": "jellyfish",
+        "format": "box",
+        "target": 0,
+        "retained_digits": [
+          0,
+          2
+        ],
+        "base": {
+          "reach": 0.38692381978034973,
+          "conditional": 0.4481036365032196,
+          "occupancy": 0.1733819706932911,
+          "share": 0.44810362314869095,
+          "draws_by_digit": {
+            "0": 9,
+            "2": 10
+          },
+          "traversals": 19,
+          "strict_same_integer": 19
+        },
+        "prorl": {
+          "reach": 0.5745580618334998,
+          "conditional": 0.6970589756965637,
+          "occupancy": 0.4005008540598623,
+          "share": 0.6970589964705407,
+          "draws_by_digit": {
+            "0": 31,
+            "2": 12
+          },
+          "traversals": 43,
+          "strict_same_integer": 43
+        },
+        "at_least_two": true
+      },
+      {
+        "problem": "LC100",
+        "slot": 2,
+        "animal": "jellyfish",
+        "format": "box",
+        "target": 0,
+        "retained_digits": [
+          0,
+          2
+        ],
+        "base": {
+          "reach": 0.811277449131012,
+          "conditional": 0.1558016687631607,
+          "occupancy": 0.12639838040453188,
+          "share": 0.5,
+          "draws_by_digit": {
+            "0": 6,
+            "2": 7
+          },
+          "traversals": 13,
+          "strict_same_integer": 13
+        },
+        "prorl": {
+          "reach": 0.18720163714571036,
+          "conditional": 0.3486451506614685,
+          "occupancy": 0.06526694298673975,
+          "share": 0.34864512988059937,
+          "draws_by_digit": {
+            "0": 6,
+            "2": 7
+          },
+          "traversals": 13,
+          "strict_same_integer": 13
+        },
+        "at_least_two": true
+      }
+    ]
+  },
+  "formats": {
+    "bare": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "box": [
+      379,
+      86,
+      34,
+      24,
+      23,
+      17
+    ],
+    "bold": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "inline": [
+      9,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "spaced": [
+      16,
+      9,
+      3,
+      2,
+      0,
+      0
+    ]
+  },
+  "total": [
+    406,
+    96,
+    37,
+    26,
+    23,
+    17
+  ],
+  "problems": 16,
+  "first_animal": 1,
+  "rose": 12,
+  "fell": 5,
+  "same_two": [
+    "LC13",
+    "LC20",
+    "LC30",
+    "LC36",
+    "LC60",
+    "LC99"
+  ],
+  "pooled": [
+    492.0,
+    0.476033,
+    0.208219,
+    0.351545,
+    0.325411,
+    0.376596
+  ],
+  "cases": [
+    [
+      "LC12",
+      2,
+      "box",
+      35.5227
+    ],
+    [
+      "LC13",
+      4,
+      "box",
+      -10.1959
+    ],
+    [
+      "LC20",
+      3,
+      "box",
+      32.1456
+    ],
+    [
+      "LC30",
+      4,
+      "box",
+      -29.9745
+    ],
+    [
+      "LC35",
+      3,
+      "box",
+      35.6288
+    ],
+    [
+      "LC36",
+      3,
+      "box",
+      -14.4071
+    ],
+    [
+      "LC38",
+      2,
+      "box",
+      66.3314
+    ],
+    [
+      "LC57",
+      2,
+      "box",
+      36.7036
+    ],
+    [
+      "LC58",
+      3,
+      "box",
+      18.9776
+    ],
+    [
+      "LC60",
+      4,
+      "box",
+      39.4119
+    ],
+    [
+      "LC65",
+      4,
+      "box",
+      60.4283
+    ],
+    [
+      "LC76",
+      3,
+      "box",
+      -24.0457
+    ],
+    [
+      "LC80",
+      2,
+      "box",
+      50.8337
+    ],
+    [
+      "LC86",
+      3,
+      "box",
+      47.4359
+    ],
+    [
+      "LC86",
+      4,
+      "box",
+      36.7036
+    ],
+    [
+      "LC99",
+      1,
+      "box",
+      24.8955
+    ],
+    [
+      "LC100",
+      2,
+      "box",
+      -15.1355
+    ]
+  ],
+  "0.01": 15
+}

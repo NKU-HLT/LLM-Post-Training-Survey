@@ -1,0 +1,7 @@
+Inputs verified: 16
+Paper checks: 531/531
+4=15 5=12 C1=18 appendix_C2=2 C2=14 C3=8 C4=65 C5=81 C6=97 C7=89 7_4=17 C8=97 C9=16
+Paired bootstrap index matches: 10000
+Post hoc median checks on covered prompts: 2/2
+Reference comparison uses manuscript precision. Full estimates are in results.json.
+PASS
