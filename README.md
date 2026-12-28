@@ -2,9 +2,9 @@
 
 **Paired behavioral diagnostics on Reasoning Gym** · Research software and data · v1.0.0
 
-This repository accompanies *Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence* by Shiwan Zhao and colleagues. It contains the code and measurements for the paper’s paired checkpoint study and a separate unit-count probe.
+This repository accompanies *Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence* by Shiwan Zhao and colleagues. It contains the code and measurements for the paper’s main paired checkpoint study and a supplementary unit-count probe.
 
-How can two models solve the same problems along different paths? We compare DeepSeek-R1-Distill-Qwen-1.5B (Base) and Nemotron-Research-Reasoning-Qwen-1.5B v1 (ProRL) on 100 leg-counting prompts. The analysis tracks answer coverage, the probability of reaching a prefix and success after reaching it. A second experiment uses 400 adapted prompts to compare digit choices at identical token histories.
+How can two models solve the same problems along different paths? We compare DeepSeek-R1-Distill-Qwen-1.5B (Base) and Nemotron-Research-Reasoning-Qwen-1.5B v1 (ProRL) on 100 leg-counting prompts. The analysis tracks answer coverage, the probability of reaching a prefix and success after reaching it. A supplementary probe uses 400 prompts adapted from the same problems to examine local reshaping at shared prefixes.
 
 ![Figure 2. Answer coverage across sampling budgets, reach and conditional success, and shared token histories.](reference/figure_2.png)
 
@@ -37,9 +37,9 @@ The intervals use paired resampling within prompt quotas. The pass@16 interval a
 |---|---|---|
 | Verify tracked files against the distribution manifest | Repository | `python -B verify_files.py` |
 | Recalculate the main results without writing tables | Repository | `python -B reproduce.py --verify-only` |
-| Reproduce the 400-prompt probe and Table C9 | Repository | `python -B unit_counts/reproduce_counts.py` |
+| Reproduce the supplementary unit-count probe and Table C9 | Repository | `python -B unit_counts/reproduce_counts.py` |
 | Run the compact checks and offline tests | Repository | `python -B check_release.py` |
-| Reconstruct both experiments from the raw records | Complete archive | `python -B check_release.py --raw ../rg-raw` |
+| Reconstruct the main study and supplementary probe from the raw records | Complete archive | `python -B check_release.py --raw ../rg-raw` |
 
 ### Complete archive
 
@@ -52,16 +52,16 @@ LLM-Post-Training-Survey/    code, compact observations, documentation
 rg-raw/                      original model responses, token IDs and replay records
 ~~~
 
-The full check reads 1,000 compressed shards and four unit-count archives. It rebuilds the six observation tables and the 243-item response annotation queue in a temporary directory, verifies all 12,368 draw seeds and the archived measurements, then applies the recorded judgments. It also checks the first-token distributions and the separate 51,200-draw probe. To keep the reconstructed tables, follow [Raw reconstruction](REPRODUCE.md#raw-reconstruction).
+The full check reads 1,000 compressed shards and four unit-count archives. It rebuilds the six observation tables and the 243-item response annotation queue in a temporary directory, verifies all 12,368 draw seeds and the archived measurements, then applies the recorded judgments. It also checks the first-token distributions and the supplementary probe’s 51,200 responses. To keep the reconstructed tables, follow [Raw reconstruction](REPRODUCE.md#raw-reconstruction).
 
 ## Explore the study
 
 - [Protocol](PROTOCOL_EN.md) and [prompt panel](data/panel.json) describe the seven sampling quotas, decoder settings and independent draws.
 - [Evidence](evidence/README.md) explains how to inspect selected histories. [Review criteria](gpu/REVIEW.md) describe the AI-assisted judgments and exclusions.
-- [Unit counts](unit_counts/README.md) documents the separate experiment and its sensitivity to the answer parser.
+- [Unit counts](unit_counts/README.md) documents the supplementary probe and its sensitivity to the answer parser.
 - [Recreate Figure 2](REPRODUCE.md#recreate-figure-2) gives the optional plotting dependencies. [Fresh inference](gpu/README.md) requires a separate environment and model weights.
 
-These measurements describe one checkpoint pair, task and decoder. The panel was used in development. Training overlap is unknown. Rerunning the analysis does not independently validate the semantic judgments. A new inference run can produce different trajectories. The experiments do not isolate the causal effect of a training component or establish long-term retention.
+The main study and supplementary probe use the same checkpoint pair and draw on the same set of 100 leg-counting problems. The panel was used in development. Training overlap is unknown. Rerunning the analysis does not independently validate the semantic judgments. A new inference run can produce different trajectories. The experiments do not isolate the causal effect of a training component or establish long-term retention.
 
 ## Citation and reuse
 
