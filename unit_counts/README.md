@@ -1,4 +1,4 @@
-# Unit counts in Section 4.5, Appendix C.10 and Table C9
+# Supplementary unit-count probe (§4.5.4, Appendix C.10 and Table C9)
 
 ## Offline verification
 
@@ -9,13 +9,13 @@ python3 -B reproduce_counts.py
 python3 -B reproduce_counts.py --raw ../../rg-raw/unit_counts
 ~~~
 
-The distributed checksums cover the translated protocol, public names, and the parent study’s seed schedule. The probe uses its own seed rule. The raw records retain their original seal. See [provenance](../PROVENANCE.md#public-distribution-v100).
+The distributed checksums cover the translated protocol, public names, and the main study’s seed schedule. The probe uses its own seed rule. The raw records retain their original seal. See [provenance](../PROVENANCE.md#public-distribution-v100).
 
 The first command verifies the frozen inputs and regenerates the reported statistics from `observations.json.gz`. The second also checks the four raw files and metadata against the frozen design, replays path products from saved decoder probabilities, checks sampled log probabilities on tracked paths and reconstructs the compact records. Both compare with `reference.json`, a snapshot generated from the archived run. Add `--output PATH` to save the results and individual cases to a new file. The reference comparison checks reproducibility. It does not independently validate the model scores.
 
 ## Study boundaries
 
-[PLAN.md](PLAN.md) records the exploratory design frozen before the new draws. The public copy omits an administrative instruction. The experiment used fresh responses. Earlier exploration informed the prompts and parser. Earlier draws do not enter these estimates. This local freeze was not an external registration. The inherited design files describe the parent study ([English guide](../PROTOCOL_EN.md)). For this probe the plan and frozen code specify the task, response budget and scoring.
+[PLAN.md](PLAN.md) records the exploratory design frozen before the new draws. The public copy omits an administrative instruction. The experiment used fresh responses. Earlier exploration informed the prompts and parser. Earlier draws do not enter these estimates. This local freeze was not an external registration. The inherited design files describe the main study ([English guide](../PROTOCOL_EN.md)). For this probe the plan and frozen code specify the task, response budget and scoring.
 
 Use the 400 sentence rows of `questions.jsonl` in order, four per problem. Exclude label rows. Each prompt supplies earlier animals' benchmark unit counts. Generation starts after a closed empty thinking block. Temperature is 0.6, top-p is 0.95 and each draw ends at EOS or 96 tokens. Each model generates four batches of 16 per input. The seed is the integer represented by the first 15 hexadecimal digits of SHA-256 over the compact UTF-8 JSON array ["fb2", model, problem ID, slot, batch, lane]. Slots start at 1, batches and lanes at 0. See `study.digest` and `collect.py`.
 
@@ -23,9 +23,9 @@ Each compact row stores the prompt index, model, five branches (reach and positi
 
 ## Reading the results
 
-- Table C9 uses `formats` and `total`. In order, the six counts are reachable, shared, target, absolute shift of at least 10 percentage points among targets, joint sampling criterion among targets, and both criteria. The table displays columns 1, 2, 3 and 6. The format keys follow the table order. Reach is positive for both decoders. Shared requires at least two digits with within-prompt occupancy at or above 0.001 for each decoder. Target also requires the benchmark digit. The 33 two-digit answers remain in the edge analysis.
+- Table C9 uses `formats` and `total`. In order, the six counts are reachable, shared, target, absolute shift of at least 10 percentage points among targets, joint sampling criterion among targets, and both criteria. The table displays columns 1, 2, 3 and 6. The format keys follow the table order. “Reachable” requires positive reach under both decoders. The “≥ 2 shared digits” column counts prefixes where at least two distinct digits each have within-prompt occupancy of at least 0.001 under both checkpoints. “Target” additionally requires the benchmark digit among those shared digits. The 33 two-digit targets contribute to the edge analysis but are ineligible for single-digit target comparisons.
 - Token IDs 15 through 24 encode digits 0 through 9. Multiply path reach by the decoder probability of a digit at that path. A conditional score at an unreachable path contributes zero occupancy. The sampling criterion requires both models to generate the benchmark digit and at least one common retained alternative at that exact history. A missing sample cannot establish zero reach.
-- `cases` reports problem ID, slot, format and ProRL minus Base change in the benchmark digit's share among retained digits in percentage points. All 17 primary cases use the boxed format. The keys 0.0001, 0.001 and 0.01 give counts under each threshold. The post hoc `same_two` check requires identical two-token decoder supports. `LC60` gives pairs of Base and ProRL percentages for reach, conditional probability and within-prompt occupancy.
+- `cases` reports problem ID, slot, format and ProRL minus Base change in the benchmark digit's share among retained digits in percentage points. At the primary threshold, 17 of the 37 target prefixes met both criteria. All 17 used the boxed format without math delimiters. The keys 0.0001, 0.001 and 0.01 give counts under each threshold. The post hoc `same_two` check requires identical two-token decoder supports. `LC60` gives pairs of Base and ProRL percentages for reach, conditional probability and within-prompt occupancy.
 - `pooled` gives the shared edge count, Base and ProRL masses averaged over 400 prompts, normalized total variation on those edges, and percentile endpoints. The 492 edges include retained digits even at histories with only one shared digit. The post hoc 95% interval uses 10,000 paired resamples of 100 problem IDs within seven quotas (NumPy default_rng, seed 546203), keeping each set of four prompts together. This measures sensitivity to panel composition.
 - `first`, `direct`, `strict` and `cap` are percentages of all 25,600 draws per checkpoint. They measure a matching first count, a matching direct count, a matching single complete answer with EOS, and truncation. A first count can be recognized before truncation. These text outcomes do not define token-level occupancy or explain the original total-count accuracy gap.
 
@@ -48,7 +48,7 @@ At the primary within-prompt threshold of 0.001, the pooled distance uses every 
 | 4 | 1 | 4 |
 | Total | 2,000 | 492 |
 
-The 96 prefixes in the Shared column of Table C9 contribute 208 edges. The other 284 retained edges each come from a prefix with only one retained digit. Such an edge can change its share in the pooled comparison even though its local share stays at one.
+The 96 prefixes in the “≥ 2 shared digits” column of Table C9 contribute 208 edges. The other 284 retained edges each come from a prefix with only one retained digit. Such an edge can change its share in the pooled comparison even though its local share stays at one.
 
 ### Direction and repeated observations
 

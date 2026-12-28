@@ -6,7 +6,7 @@ Recalculate the numerical results of the 100-prompt leg-counting study in *Large
 
 [Figure 2](reference/figure_2.png) and the [CPU verification summary](reference/verification.txt) are fixed references from the checked run. You can read them before installing anything. Neither is an input to the calculations.
 
-**Post hoc position review (Appendix C.8).** We excluded one Base subtotal on LC49 and one ProRL animal quantity on LC99 without replacement. Both prompts remain in the 100-prompt panel. The paper uses 197 prefixes (102 Base, 95 ProRL), 287 counting edges and 90 intervention sites (54 Base, 36 ProRL). The archive retains all 199 candidate histories and all 91 original site records for verification. Only the LC99 position had continuations. We exclude its 48 draws from the estimates, leaving 12,320 of 12,368 draws for analysis. The 6,400 evaluation responses, answer and block estimates, 509 first-token edges and the separate unit-count probe are unchanged.
+**Post hoc position review (Appendix C.8).** We excluded one Base subtotal on LC49 and one ProRL animal quantity on LC99 without replacement. Both prompts remain in the 100-prompt panel. The paper uses 197 prefixes (102 Base, 95 ProRL), 287 counting edges and 90 intervention sites (54 Base, 36 ProRL). The archive retains all 199 candidate histories and all 91 original site records for verification. Only the LC99 position had continuations. We exclude its 48 draws from the estimates, leaving 12,320 of 12,368 draws for analysis. The 6,400 evaluation responses, answer and block estimates, 509 first-token edges and the supplementary unit-count probe are unchanged.
 
 ## Retention bounds in §§3.4 and 7.2 and Table B1
 
@@ -30,11 +30,11 @@ python3 -B first_token_top_p.py --raw ../rg-raw/formal
 
 The script prints CSV to standard output and reports verification on standard error. It checks the original first-token distributions and compares all ten rows with the archived CSV. This separate post hoc check needs no model weights or GPU. The 531 checks still run with part 1 alone. The 22 prompts were selected once at top-p 0.95. Other cutoffs change only the first-token distributions. See [methods](METHODS.md) for the two distances and [results map](RESULTS_MAP.md) for the denominators.
 
-## Separate probe in Appendix C.10
+## Supplementary unit-count probe
 
-See [unit counts](unit_counts/README.md) for the additional 400 adapted prompts, 51,200 draws and Table C9. The script prints the LC60 local distance and digit draws alongside the pooled results. With the CPU dependencies below, run `python3 -B unit_counts/reproduce_counts.py` here. Add `--raw ../rg-raw/unit_counts` to verify the four additional archives. These checks are separate from the 531 reference fields below.
+The [supplementary probe](unit_counts/README.md) in §4.5.4 and Appendix C.10 (Table C9) uses 400 prompts adapted from the same 100 problems and 51,200 fresh draws. The script prints the LC60 local distance and digit draws alongside the pooled results. With the CPU dependencies below, run `python3 -B unit_counts/reproduce_counts.py` here. Add `--raw ../rg-raw/unit_counts` to verify the four additional archives. These checks are separate from the 531 reference fields below.
 
-## What can be reproduced for the original task
+## What can be reproduced for the main study
 
 | Workflow | Verification status and scope |
 |---|---|
@@ -61,7 +61,8 @@ Expect `Paper checks: 531/531`, `Paired bootstrap index matches: 10000` and `PAS
 
 | Goal | Start here | Requirements |
 |---|---|---|
-| Check the numbers in the paper | [CPU instructions](#cpu-recalculation) | Bundled data, Python and NumPy |
+| Check the main study’s 531 reference fields | [CPU instructions](#cpu-recalculation) | Bundled data, Python and NumPy |
+| Reproduce the supplementary unit-count probe and Table C9 | [Probe instructions](#supplementary-unit-count-probe) | Bundled data, Python and NumPy |
 | Rebuild observations from the original records | [Raw reconstruction](#raw-reconstruction) | Both parts, Python and NumPy on Linux or macOS |
 | Inspect the original study design | [Frozen protocol](gpu/engine/design/PROTOCOL.md), [settings](data/protocol.json), [panel](data/panel.json) | No model files |
 | Generate a fresh paired run | [GPU instructions](gpu/README.md) | Separate Linux environment, two GPUs and both pinned models |
@@ -132,13 +133,13 @@ The script reads `figure_2.csv` and `figure_2c.csv` and writes `figure_2.pdf` an
 
 ## Scope
 
-Base is DeepSeek-R1-Distill-Qwen-1.5B. ProRL is Nemotron-Research-Reasoning-Qwen-1.5B v1. Both checkpoints were fixed. This quota panel had been used during protocol development. The formal run used fresh draws. Overlap with training data is unknown. The results concern this task and decoder. The probes do not estimate training gains.
+Base is DeepSeek-R1-Distill-Qwen-1.5B. ProRL is Nemotron-Research-Reasoning-Qwen-1.5B v1. Both checkpoints were fixed. This quota panel had been used during protocol development. The formal run used fresh draws. Overlap with training data is unknown. The results of the main study and supplementary probe are specific to their respective tasks and the decoder used. Neither estimates training gains.
 
 ## Integrity and availability
 
 For a transfer, copy the files listed in MANIFEST.sha256 and the manifest itself. Preserve their relative paths, case and bytes. The receiving account needs directory traversal and file read access. Include the two hidden Git configuration files listed in the manifest. Keep the original file permissions private where appropriate. Run `python3 -B verify_files.py` after copying. Alternatively, use `sha256sum -c MANIFEST.sha256` on Linux or `shasum -a 256 -c MANIFEST.sha256` on macOS. This manifest covers the maintained sources, documentation and reference data. It excludes itself and the disposable `reproduced/` outputs. `SHA256SUMS` is the smaller input list checked by the CPU program. Keep the two environments separate. CPU users do not need the GPU packages.
 
-For the complete supplementary materials, preserve both directories, each with its own manifest and notices. Part 1 alone supports the compact checks. Part 2 is required to inspect all original responses. No GPU, weights or remote service is needed for either CPU route. To cite or reuse the study, see [provenance](PROVENANCE.md) and [NOTICE](NOTICE). Apache 2.0 covers the authors' software. CC BY 4.0 covers the authors' rights in measurements, annotations, tables, documentation and other study materials. Part 1 includes benchmark items, masked model excerpts and token sequences that can reveal text. Masking hides review labels only. Check the [source-specific limits](NOTICE) before redistributing content. Obtain weights separately under the providers' terms for new inference.
+For the complete supplementary materials, preserve both directories, each with its own manifest and notices. Part 1 alone supports the compact checks. Part 2 is required to inspect all original responses. No GPU, weights or remote service is needed for either CPU route. To cite or reuse the study, see [provenance](PROVENANCE.md) and [NOTICE](NOTICE). Apache 2.0 covers the authors' software. CC BY 4.0 covers the authors' rights in measurements, annotations, tables, documentation and other study materials. Part 1 includes benchmark items, masked model excerpts and token sequences that can reveal text. The masked review excerpts omit the checkpoint, prompt ID, automatic label and reference value. Readers may still recognize an item from the text. Check the [source-specific limits](NOTICE) before redistributing content. Obtain weights separately under the providers' terms for new inference.
 
 ## Unit counts across distinct histories
 

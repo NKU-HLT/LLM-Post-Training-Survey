@@ -1,10 +1,10 @@
 # From observations to the manuscript
 
-For the separate probe in §4.5 and Appendix C.10, see [unit counts](unit_counts/README.md). Its own script verifies Table C9 and the LC60 example in C.10. The original output key `C9` and file `appendix_C9.csv` below refer to the worked example in subsection C.9.
+The output key `C9` and file `appendix_C9.csv` refer to the LC01 worked example in Appendix C.9. The [supplementary unit-count probe](unit_counts/README.md) has a separate script for Table C9 and the LC60 example in Appendix C.10. Its checks are separate from the 531 reference fields for the main study.
 
 [analysis_rg.py](analysis_rg.py) computes estimates. [reproduce.py](reproduce.py) formats outputs and compares them with [manually transcribed reference fields](reference/paper.txt). The 531 checks include repeated results, individual interval endpoints, labels and undefined values. They do not parse LaTeX or constitute 531 independent tests. An underscore skips an unreported field, a tilde marks an approximate displayed value and null denotes an undefined result. See [methods](METHODS.md) for units and denominators.
 
-| Location | Computation | Inputs in data/ | Output under reproduced/ |
+| Location | Computation | Inputs (in `data/` unless specified) | Output (under `reproduced/` unless specified) |
 |---|---|---|---|
 | Abstract, §4.5, Table 4 | answers | evaluation, indices | table_4.csv |
 | §4.5.2 and C.5, success counts on covered prompts | answers | evaluation | covered_prompts.csv and C4 in results.json |
@@ -20,6 +20,7 @@ For the separate probe in §4.5 and Appendix C.10, see [unit counts](unit_counts
 | C.7, Table C7 | interventions | evaluation, sites, continuations | table_C7.csv, table_C7_contrasts.csv |
 | C.8, Table C8 | blocks, interventions, audit | evaluation, review files, sites, continuations | table_C8.csv, table_C8_sites.csv and C8 in results.json |
 | C.9, worked example | interventions, paper_sites | panel, evaluation, sites, continuations | appendix_C9.csv and C9 in results.json |
+| §4.5.4, C.10, Table C9 | [unit_counts/reproduce_counts.py](unit_counts/reproduce_counts.py) | `unit_counts/observations.json.gz` | Prints results to the terminal and checks them against `unit_counts/reference.json`. Use `--output PATH` to save a new JSON file. |
 
 ### Covered prompts in §4.5.2 and Appendix C.5
 
@@ -34,8 +35,9 @@ The original output names are retained for compatibility. The group `7_4` is a f
 | §4.5 and C.5 | Table C5 reports the full panel and the 54 prompts with a consistent match at both checkpoints. For the 22 jointly solved prompts, `cross_level.py` checks 479/686 verified and 492/704 total ProRL responses beginning on an entering edge. |
 | C.7, overlap and reach | `C5.posthoc.overlap` counts the intersection of the 54 jointly visited prompts with each checkpoint's eligible intervention prompts (18 Base, four ProRL). The third field of each C7 reach vector gives median depth (25 and 195 tokens). |
 | §4.5, §8.2 and Table C7 | In `table_C7_contrasts.csv`, `primary.local` compares the two supplied digits. For `supplement.replace`, multiply that difference by the observed edge’s within-prompt occupancy. Both `posthoc.free` and `primary.arrival` compare the benchmark digit with free continuation. Only the latter weights each difference by its own prefix reach. Average after weighting across the 54 Base or 36 ProRL sites retained after review. |
+| §8.2, upper bounds | In the `7_4` group of `results.json`, `base.bound_pp` and `prorl.bound_pp` give 100 times the mean prefix reach at the retained sites for each checkpoint. These bounds on the absolute change in mean answer success apply to both intervention rules. |
 | §8.2, prespecified retest in C.7 | C7 `zero_A` tracks all prompts with no verified answer in 16 batch A draws (74 Base, 76 ProRL). Independent batch B yielded 4/1,184 and 1/1,216 verified answers. |
-| §8.2, post hoc comparison at the end of C.7 | In `section_7_4.csv`, read `full`, `zero_A` and `excluded` for reviewed sites (54/36), batch A failures (42/35) and decoder exclusion (40/35). On the remaining sites, the benchmark digit beat the observed digit on 13/40 Base and 5/35 ProRL prompts. The rest tied. These counts use separate continuations at the selected sites. |
+| §8.2, post hoc comparison at the end of C.7 | In `section_7_4.csv`, read `full`, `zero_A` and `excluded` for reviewed sites (54/36), batch A failures (42/35) and decoder exclusion (40/35). Among sites where the decoder excluded the benchmark digit, the benchmark digit beat the observed digit on 13/40 Base and 5/35 ProRL prompts. The rest tied. These counts use separate continuations at the selected sites. |
 | §8.3 and C.7 | `low_reach` and `low_reach_wins` in the same CSV use the **full** sets. They count sites below 0.001 and, among them, sites with more verified continuations after the benchmark digit than the observed digit. |
 | C.8 | See Table C8 for the recognition variants and matched positions in the reviewed sample. The separate semantic and exit checks below use the locked AI-assisted review. |
 
@@ -95,7 +97,7 @@ The same script joins data/replay.csv and the non-root rows of data/edges.csv by
 | Status | Comparisons |
 |---|---|
 | Prespecified primary | Paired pass@1 gap, occupancy at 0.001, local b−o and on-arrival R(b−f) |
-| Prespecified secondary and sensitivity | pass@8 and pass@16, repeat coverage, starfish split, strict and permissive scoring, A-zero screen with B retest, thresholds 0.0001 and 0.01, R pm (b−o), separate length-normalized observations |
+| Prespecified secondary and sensitivity | pass@8 and pass@16, repeat coverage, split by whether starfish appeared first, strict and permissive scoring, A-zero screen with B retest, thresholds 0.0001 and 0.01, R pm (b−o), separate length-normalized observations |
 | Prespecified procedures | Block accounting, exact-state union, source replay, sample-based bounds, fixed-panel and prompt intervals, first eligible example, audit sampling |
 | Post hoc in §4.5 and C.5 | Median successes on each checkpoint's covered prompts, joint coverage, first-token membership, verified counts, A/B split checks, starfish in any position and overlap with intervention sites |
 | Post hoc in §4.5 and C.6 | First-token modes and mean probabilities, first excluded prefix token by history and candidate digit edge, first-token top-p sweep and full-distribution TV |
