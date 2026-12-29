@@ -1,8 +1,30 @@
 # LLM Post-Training Survey
 
-**Paired behavioral diagnostics on Reasoning Gym** · Research software and data · v1.0.0
+[**Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence**](https://arxiv.org/abs/2604.07941)
 
-This repository accompanies *Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence* by Shiwan Zhao and colleagues. It contains the code and measurements for the paper’s main paired checkpoint study and a supplementary unit-count probe.
+Shiwan Zhao et al. · [arXiv:2604.07941](https://arxiv.org/abs/2604.07941) · [Read the PDF](https://arxiv.org/pdf/2604.07941) · [Code and data v1.0.0](https://github.com/NKU-HLT/LLM-Post-Training-Survey/releases/tag/v1.0.0) · [Quick start](#quick-start) · [Citation](#citation)
+
+## Overview
+
+**Why does a model solve more problems after post-training?** It may reach a useful reasoning step more often, finish correctly more often once it gets there, or do both.
+
+We examine supervised fine-tuning, preference optimization, reinforcement learning, and distillation through three complementary roles.
+
+- **Effective support expansion.** Which previously rare state–action pairs cross a specified frequency threshold?
+- **Policy reshaping.** How does probability shift among pairs that meet the threshold at both checkpoints?
+- **Behavioral consolidation.** Which behaviors persist through later training or transfer to a model that acts without assistance?
+
+We reviewed 15 comparisons across 14 studies. None reported the matched state–action frequencies needed to distinguish expansion from reshaping. Our fixed-prefix protocol measures how often each model reaches the same partial response and how often it succeeds from there.
+
+![Figure 1. Trajectory sources and supervision signals suggest which roles a training stage may serve. Answer outcomes, prefix reach, conditional success, state–action occupancy, and retention tests help distinguish those roles.](reference/figure_1.png)
+
+*Figure 1. Functional roles and behavioral evidence in LLM post-training.* [View in the paper](https://arxiv.org/pdf/2604.07941v3#page=2)
+
+## Supplementary materials
+
+**Paired behavioral diagnostics on Reasoning Gym** · [Research software and data v1.0.0](https://github.com/NKU-HLT/LLM-Post-Training-Survey/releases/tag/v1.0.0)
+
+This repository contains the code and measurements for the paired checkpoint study in Section 4.5 and the supplementary unit-count probe in Appendix C.10.
 
 How can two models solve the same problems along different paths? We compare DeepSeek-R1-Distill-Qwen-1.5B (Base) and Nemotron-Research-Reasoning-Qwen-1.5B v1 (ProRL) on 100 leg-counting prompts. The analysis tracks answer coverage, the probability of reaching a prefix and success after reaching it. A supplementary probe uses 400 prompts adapted from the same problems to examine local reshaping at shared prefixes.
 
@@ -63,14 +85,33 @@ The full check reads 1,000 compressed shards and four unit-count archives. It re
 
 The main study and supplementary probe use the same checkpoint pair and draw on the same set of 100 leg-counting problems. The panel was used in development. Training overlap is unknown. Rerunning the analysis does not independently validate the semantic judgments. A new inference run can produce different trajectories. The experiments do not isolate the causal effect of a training component or establish long-term retention.
 
-## Citation and reuse
+## Citation
 
-Please cite the paper and identify the software version with [CITATION.cff](CITATION.cff). [Provenance](PROVENANCE.md) lists the model revisions, benchmark source and changes made for distribution.
+Please cite the [survey](https://arxiv.org/abs/2604.07941) when referring to the framework or findings. If you use the code or data, also report the [release version](https://github.com/NKU-HLT/LLM-Post-Training-Survey/releases/tag/v1.0.0) you used. [CITATION.cff](CITATION.cff) lists the paper as the preferred citation and records the software version.
+
+```bibtex
+@article{zhao2026llmposttraining,
+  title   = {{Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence}},
+  author  = {Zhao, Shiwan and Wang, Zhihu and Zhao, Xuyang and
+             Zhou, Jiaming and Xu, Caiyue and Liu, Chenfei and
+             Zhang, Liting and Jia, Yuhang and Zhang, Yanzhe and
+             Yu, Hualong and Xu, Zichen and Li, Qicheng and
+             Qin, Yong},
+  journal = {arXiv preprint arXiv:2604.07941},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2604.07941},
+  url     = {https://arxiv.org/abs/2604.07941}
+}
+```
+
+## License and attribution
+
+[Provenance](PROVENANCE.md) lists the model revisions, benchmark source and changes made for distribution.
 
 | Material | Terms and attribution |
 |---|---|
 | Original software, tests and scripts | [Apache 2.0](LICENSE) |
-| Study design, measurements, annotations, tables, figure and documentation | [CC BY 4.0](LICENSE-DATA.txt) covers the rights the authors hold in these contributions and in the selection and arrangement of the records. |
+| Study design, measurements, annotations, tables, figures and documentation | [CC BY 4.0](LICENSE-DATA.txt) covers the rights the authors hold in these contributions and in the selection and arrangement of the records. |
 | Benchmark material | The 100 questions and reference answers come from [Reasoning Gym 0.1.25](https://pypi.org/project/reasoning-gym/0.1.25/). The authors adapted the panel into 400 unit-count prompts. The package uses Apache 2.0. See [NOTICE](NOTICE) for the changes and attribution. |
 
 ### Third-party materials and model outputs

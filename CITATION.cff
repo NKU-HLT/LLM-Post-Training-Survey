@@ -4,6 +4,7 @@ message: Please cite the paper and identify the version of the research software
 title: LLM Post-Training Survey — Paired behavioral diagnostics on Reasoning Gym
 type: software
 version: 1.0.0
+repository-code: https://github.com/NKU-HLT/LLM-Post-Training-Survey
 authors:
 - given-names: Shiwan
   family-names: Zhao
@@ -37,3 +38,37 @@ keywords:
 - post-training
 - behavioral evaluation
 - reproducibility
+preferred-citation:
+  type: article
+  title: "Large Language Model Post-Training: An Analytical Survey of Functional Roles and Behavioral Evidence"
+  authors:
+  - given-names: Shiwan
+    family-names: Zhao
+  - given-names: Zhihu
+    family-names: Wang
+  - given-names: Xuyang
+    family-names: Zhao
+  - given-names: Jiaming
+    family-names: Zhou
+  - given-names: Caiyue
+    family-names: Xu
+  - given-names: Chenfei
+    family-names: Liu
+  - given-names: Liting
+    family-names: Zhang
+  - given-names: Yuhang
+    family-names: Jia
+  - given-names: Yanzhe
+    family-names: Zhang
+  - given-names: Hualong
+    family-names: Yu
+  - given-names: Zichen
+    family-names: Xu
+  - given-names: Qicheng
+    family-names: Li
+  - given-names: Yong
+    family-names: Qin
+  journal: "arXiv preprint arXiv:2604.07941"
+  year: 2026
+  doi: 10.48550/arXiv.2604.07941
+  url: https://arxiv.org/abs/2604.07941
